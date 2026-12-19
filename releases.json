@@ -1,0 +1,34 @@
+{
+  "source": {
+    "publisher": "simplty",
+    "repository": "https://github.com/simplty/Personal-Workbench-Orca-Plugin.git"
+  },
+  "releases": [
+    {
+      "version": "1.3.0",
+      "tag": "v1.3.0",
+      "minOrca": "1.4.310",
+      "commit": "42dc8c3f4e7aba1968d0cf82e660602cb5e35184",
+      "contentHash": "f12f40962d14bdccffc3265e3dc7bdc5f5a9ab45ae241cb02ab5b9f570bf7eef",
+      "protocol": 2,
+      "permissions": [
+        "agent:launch",
+        "agent:read",
+        "storage:own",
+        "workspace:read"
+      ],
+      "capabilities": [
+        "presence",
+        "note",
+        "one-shot",
+        "model-choice",
+        "next-step",
+        "round-wait",
+        "draft-check",
+        "session-bookmark",
+        "resume-terminal",
+        "private-transfer"
+      ]
+    }
+  ]
+}
