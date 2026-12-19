@@ -1,0 +1,26 @@
+{
+  "source": {
+    "publisher": "simplty",
+    "repository": "https://github.com/simplty/i-workbench.git"
+  },
+  "releases": [
+    {
+      "version": "0.0.8",
+      "tag": "i-Workbench-v0.0.8",
+      "commit": "6099ed6e2a5ae2ecf5f17b3743b3bfc3a6394d7d",
+      "ledger": 5,
+      "publishedAt": "2026-12-19T17:04:07.885Z",
+      "notes": "统一发行仓至 simplty/i-workbench，新增工作台助手在线检测更新与一键 SHA-256 校验更新闭环，支持 macOS 菜单栏模板图标与原地更新重启。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.8",
+      "assets": {
+        "win-x64": {
+          "build": "84642fc9ccb5074df6d0112a",
+          "fileName": "WorkbenchAssistant-0.0.8-84642fc9ccb5074df6d0112a-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.8/WorkbenchAssistant-0.0.8-84642fc9ccb5074df6d0112a-win-x64-Setup.exe",
+          "sha256": "6a5b87374465af2da84ac21ac4e3e505691602bf480d24fc69be21a959781ade",
+          "size": 206965854
+        }
+      }
+    }
+  ]
+}
