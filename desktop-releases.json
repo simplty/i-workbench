@@ -45,6 +45,24 @@
           "size": 210795209
         }
       }
+    },
+    {
+      "version": "0.0.10",
+      "tag": "i-Workbench-v0.0.10",
+      "commit": "8a2fc74f66877bfd785f9349538f978091083f57",
+      "ledger": 5,
+      "publishedAt": "2026-12-19T17:27:46.958Z",
+      "notes": "支持 macOS 系统代理（scutil --proxy）只读检测与 Electron 主进程系统代理下载，修复 Mac 端在系统代理下在线检查更新超时的问题。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.10",
+      "assets": {
+        "win-x64": {
+          "build": "78a241efa4dc49c5a8900476",
+          "fileName": "WorkbenchAssistant-0.0.10-78a241efa4dc49c5a8900476-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.10/WorkbenchAssistant-0.0.10-78a241efa4dc49c5a8900476-win-x64-Setup.exe",
+          "sha256": "1ff8abbde19c2f1da1d70bad9a259ae5ea6102f50e263e0d17eac37bf8d6dc65",
+          "size": 206968415
+        }
+      }
     }
   ]
 }
