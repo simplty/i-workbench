@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>工作台 Orca 插件</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="./main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div id="sessions" class="strip" role="group" aria-label="本工作区会话" hidden></div>
+      <div class="row" id="headline">
+        <h1>工作台 Orca 插件</h1>
+        <span class="pill" id="running" hidden></span>
+        <button type="button" id="refresh" aria-label="刷新会话" title="刷新会话">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+            <path d="M21 3v6h-6"></path>
+          </svg>
+        </button>
+        <button type="button" id="more" aria-label="更多操作" popovertarget="pending" hidden>···</button>
+        <div id="pending" popover="auto">
+          <div></div>
+          <button type="button" popovertarget="pending" popovertargetaction="hide">重新检查</button>
+        </div>
+      </div>
+      <div class="row notice" id="connection" hidden>
+        <span role="status"></span>
+        <button type="button">重新检查</button>
+      </div>
+      <nav aria-label="会话章节" id="sections" class="strip" hidden></nav>
+    </header>
+    <main>
+      <p role="status" id="empty">正在读取当前工作区…</p>
+      <aside id="unadded-card" class="state-card" hidden aria-live="polite">
+        <strong id="unadded-title"></strong>
+        <p id="unadded-desc"></p>
+        <div class="row state-actions">
+          <button type="button" id="unadded-action" class="submit"></button>
+        </div>
+      </aside>
+      <div id="cards" hidden>
+        <aside id="ask" hidden><strong>需要你拍板</strong><p class="text"></p></aside>
+        <div id="title"></div>
+        <aside id="reconnect-bar" class="reconnect-bar" role="status" aria-live="polite" hidden>
+          <div class="row reconnect-head">
+            <span class="reconnect-dot" aria-hidden="true"></span>
+            <span id="reconnect-text" class="reconnect-text"></span>
+            <button type="button" id="reconnect-now">立即重连</button>
+          </div>
+          <details id="reconnect-details" class="reconnect-details">
+            <summary>查看连接与草稿保护说明</summary>
+            <p id="reconnect-detail-text"></p>
+          </details>
+        </aside>
+        <section id="purpose" data-section="目的"></section>
+        <details id="owner" data-section="归属">
+          <summary>归属 <span></span></summary>
+          <aside id="discussion" hidden></aside>
+          <div></div>
+        </details>
+        <div id="next-step" data-section="下一步"></div>
+        <section id="checks" data-section="检查">
+          <h2>跑完要检查</h2>
+          <div></div>
+        </section>
+        <section id="plans" data-section="A/B 预案">
+          <h2>A / B 预案</h2>
+          <div id="planA"></div>
+          <div id="planB"></div>
+        </section>
+        <details id="links" data-section="上下游">
+          <summary>上下游 <span></span></summary>
+          <div></div>
+        </details>
+        <details id="status" data-section="状态">
+          <summary>最新状态 <span></span></summary>
+          <div></div>
+        </details>
+        <details id="notes" data-section="随手交代">
+          <summary>随手交代 <span></span></summary>
+          <div></div>
+        </details>
+      </div>
+    </main>
+    <footer></footer>
+    <template id="composer">
+      <form aria-label="提交随手交代">
+        <div class="composer-box">
+          <textarea id="note" aria-label="随手交代" rows="2" maxlength="4096" placeholder="记下要查的事，或等哪个会话…"></textarea>
+          <div class="row composer-actions">
+            <output for="note"></output>
+            <button type="submit" class="submit" aria-label="发送随手交代" title="发送随手交代">↑</button>
+          </div>
+        </div>
+      </form>
+    </template>
+  </body>
+</html>
