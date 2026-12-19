@@ -70,6 +70,24 @@
           "size": 208714354
         }
       }
+    },
+    {
+      "version": "0.0.11",
+      "tag": "i-Workbench-v0.0.11",
+      "commit": "5a2442d65811ef05956a5bf4c1bf4019be1f74dd",
+      "ledger": 5,
+      "publishedAt": "2026-12-19T17:58:29.942Z",
+      "notes": "i-Workbench 0.0.11：首次必选引导、顶栏三页与设置双栏、工作空间安全停机迁移、安装器双拦截、全局更名与跨机自动探活/永久ID防误报/Orca改名同步",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.11",
+      "assets": {
+        "win-x64": {
+          "build": "071c33e55257bfcf1e7e2d39",
+          "fileName": "WorkbenchAssistant-0.0.11-071c33e55257bfcf1e7e2d39-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.11/WorkbenchAssistant-0.0.11-071c33e55257bfcf1e7e2d39-win-x64-Setup.exe",
+          "sha256": "5d781963abbb0409989484fa323dcc4e57ecdd83af9c9941809c36e3da8988e5",
+          "size": 207034975
+        }
+      }
     }
   ]
 }
