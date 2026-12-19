@@ -21,6 +21,23 @@
           "size": 206965854
         }
       }
+    },
+    {
+      "version": "0.0.9",
+      "tag": "i-Workbench-v0.0.9",
+      "commit": "39a30a132a0468448afa1b2c286f8346bc644de2",
+      "ledger": 5,
+      "publishedAt": "2026-12-19T17:19:19.932Z",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.9",
+      "assets": {
+        "darwin-arm64": {
+          "build": "0d7f1ea3d41c063804669297",
+          "fileName": "WorkbenchAssistant-0.0.9-0d7f1ea3d41c063804669297-darwin-arm64.dmg",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.9/WorkbenchAssistant-0.0.9-0d7f1ea3d41c063804669297-darwin-arm64.dmg",
+          "sha256": "9ff1dbbd4cfce9164ecc6744e0451bd2ed9ffe4bf809eda1680df1acf9f59225",
+          "size": 210795209
+        }
+      }
     }
   ]
 }
