@@ -113,6 +113,24 @@
           "size": 209716728
         }
       }
+    },
+    {
+      "version": "0.0.13",
+      "tag": "i-Workbench-v0.0.13",
+      "commit": "8866ee4ddf5a66a54e45846cf2efcb05bea11003",
+      "ledger": 5,
+      "publishedAt": "2026-12-20T03:28:30.131Z",
+      "notes": "i-Workbench 0.0.13：修复远端离线时 /resolve 超时撞车误报未验证主机，缩短探活超时至 2.5s",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.13",
+      "assets": {
+        "win-x64": {
+          "build": "73e29bd85393037d489285e0",
+          "fileName": "WorkbenchAssistant-0.0.13-73e29bd85393037d489285e0-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.13/WorkbenchAssistant-0.0.13-73e29bd85393037d489285e0-win-x64-Setup.exe",
+          "sha256": "4ba5cd9d796673ab91f8b3b8c9387a9378ba03bec45e60234ae4adb1c94c1991",
+          "size": 207034975
+        }
+      }
     }
   ]
 }
