@@ -292,6 +292,24 @@
           "size": 209832459
         }
       }
+    },
+    {
+      "version": "0.0.21",
+      "tag": "i-Workbench-v0.0.21",
+      "commit": "dbd73ca4b8f08c783c0f9141b0877d6ebb328546",
+      "ledger": 7,
+      "publishedAt": "2026-12-20T18:00:08.197Z",
+      "notes": "Core Ledger v7 Orca Bot 专属属性登记（GAP-40）、个人参谋与 workbench-decision-brief 退场、macOS 跨账本更新委托修复",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.21",
+      "assets": {
+        "win-x64": {
+          "build": "bb3b60543b4d30a5a6a432b2",
+          "fileName": "WorkbenchAssistant-0.0.21-bb3b60543b4d30a5a6a432b2-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.21/WorkbenchAssistant-0.0.21-bb3b60543b4d30a5a6a432b2-win-x64-Setup.exe",
+          "sha256": "649b85c7760e1682fa11113236cbb860d4ce768e188a89e2b83b9f2c6241fa4a",
+          "size": 207319647
+        }
+      }
     }
   ]
 }
