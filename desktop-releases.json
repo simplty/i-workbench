@@ -181,6 +181,24 @@
           "size": 211446541
         }
       }
+    },
+    {
+      "version": "0.0.16",
+      "tag": "i-Workbench-v0.0.16",
+      "commit": "b02a07df193f8f0064c32c24c1fd2a88e4c421a2",
+      "ledger": 5,
+      "publishedAt": "2026-12-20T06:05:57.905Z",
+      "notes": "i-Workbench 0.0.16：新增网页版本展示与旧缓存自动刷新提示、三端共享 Notion 首次认领唯一维护权直白询问与旧三表未配「工作台数据」温和引导（GAP-37 体验细化）。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.16",
+      "assets": {
+        "win-x64": {
+          "build": "bbad7fee8896d5c5369d9f3a",
+          "fileName": "WorkbenchAssistant-0.0.16-bbad7fee8896d5c5369d9f3a-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.16/WorkbenchAssistant-0.0.16-bbad7fee8896d5c5369d9f3a-win-x64-Setup.exe",
+          "sha256": "a3b88e067fde2009931e03c43938fc5db7d8f4518d087b553e87f59287f57314",
+          "size": 207058015
+        }
+      }
     }
   ]
 }
