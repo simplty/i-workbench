@@ -69,21 +69,59 @@
             <p id="reconnect-detail-text"></p>
           </details>
         </aside>
-        <section id="purpose" data-section="目的"></section>
-        <details id="owner" data-section="归属">
-          <summary>归属 <span></span></summary>
-          <aside id="discussion" hidden></aside>
-          <div></div>
-        </details>
-        <div id="next-step" data-section="下一步"></div>
-        <section id="checks" data-section="检查">
-          <h2>跑完要检查</h2>
-          <div></div>
+        <section id="purpose" class="focus-card" data-section="目的"></section>
+        <section id="owner" class="sec-card owner-card" data-section="归属" data-collapsed="true">
+          <div class="owner-head-bar">
+            <button type="button" class="sec-toggle owner-head-toggle" id="owner-toggle" aria-expanded="false" aria-controls="owner-body">
+              <span class="sec-k">归属</span>
+              <span class="sec-summary" id="owner-summary">未归属</span>
+            </button>
+            <span class="fold-help-slot" id="owner-help"></span>
+            <div class="owner-bookmark-mount" id="owner-bookmark-tools"></div>
+            <button type="button" class="sec-chev-btn" aria-label="展开归属设置" aria-expanded="false" aria-controls="owner-body">▸</button>
+          </div>
+          <div id="owner-later-strip" class="owner-later-mount" hidden></div>
+          <div id="owner-body" class="sec-card-body" hidden>
+            <aside id="discussion" hidden></aside>
+            <div class="owner-fields"></div>
+          </div>
         </section>
-        <section id="plans" data-section="A/B 预案">
-          <h2>A / B 预案</h2>
-          <div id="planA"></div>
-          <div id="planB"></div>
+        <section id="next-step" class="focus-card fold-card" data-section="下一步" data-collapsed="false" aria-label="下一步">
+          <div class="fold-card-head">
+            <h2 class="fold-heading">
+              <button type="button" class="fold-toggle" aria-expanded="true" aria-controls="next-step-body">下一步</button>
+            </h2>
+            <span class="fold-summary" id="next-step-summary" hidden>未记录</span>
+            <div class="fold-actions" id="next-step-actions"></div>
+            <button type="button" class="sec-chev-btn fold-chevron" aria-label="收起下一步" aria-expanded="true" aria-controls="next-step-body">▾</button>
+          </div>
+          <div id="next-step-body" class="fold-card-body"></div>
+        </section>
+        <section id="checks" class="focus-card fold-card" data-section="检查" data-collapsed="false">
+          <div class="fold-card-head">
+            <h2 class="fold-heading">
+              <button type="button" class="fold-toggle" aria-expanded="true" aria-controls="checks-body">跑完要检查</button>
+            </h2>
+            <span class="fold-help-slot" id="checks-help"></span>
+            <span class="fold-summary" id="checks-summary" hidden>暂无检查项</span>
+            <div class="fold-actions" id="checks-actions"></div>
+            <button type="button" class="sec-chev-btn fold-chevron" aria-label="收起检查项" aria-expanded="true" aria-controls="checks-body">▾</button>
+          </div>
+          <div id="checks-body" class="fold-card-body"></div>
+        </section>
+        <section id="plans" class="focus-card fold-card" data-section="A/B 预案" data-collapsed="false">
+          <div class="fold-card-head">
+            <h2 class="fold-heading">
+              <button type="button" class="fold-toggle" aria-expanded="true" aria-controls="plans-body">A / B 预案</button>
+            </h2>
+            <span class="fold-help-slot" id="plans-help"></span>
+            <span class="fold-summary" id="plans-summary" hidden>未填写</span>
+            <button type="button" class="sec-chev-btn fold-chevron" aria-label="收起 A / B 预案" aria-expanded="true" aria-controls="plans-body">▾</button>
+          </div>
+          <div id="plans-body" class="fold-card-body">
+            <div id="planA"></div>
+            <div id="planB"></div>
+          </div>
         </section>
         <details id="links" data-section="上下游">
           <summary>上下游 <span></span></summary>
@@ -93,13 +131,20 @@
           <summary>最新状态 <span></span></summary>
           <div></div>
         </details>
-        <details id="notes" data-section="随手交代">
-          <summary>随手交代 <span></span></summary>
-          <div></div>
-        </details>
+        <section id="notes" class="focus-card handover-stream-card" data-section="随手交代">
+          <div class="handover-stream-head">
+            <h2>随手交代</h2>
+            <span class="fold-help-slot" id="notes-help"></span>
+            <span id="notes-count" class="handover-count"></span>
+          </div>
+          <div id="notes-composer" class="notes-composer-mount"></div>
+          <details id="notes-history" class="notes-history" hidden>
+            <summary>交代记录 <span></span></summary>
+            <div id="notes-list"></div>
+          </details>
+        </section>
       </div>
     </main>
-    <footer></footer>
     <template id="composer">
       <form aria-label="提交随手交代">
         <div class="composer-box">
