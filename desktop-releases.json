@@ -156,6 +156,24 @@
           "size": 207037535
         }
       }
+    },
+    {
+      "version": "0.0.15",
+      "tag": "i-Workbench-v0.0.15",
+      "commit": "e355b73fff73d039a0ca08211c0378c8be92f8bf",
+      "ledger": 5,
+      "publishedAt": "2026-12-20T05:22:09.038Z",
+      "notes": "合并本地工作空间 Orca 身份运行期热刷新与停机防死锁、跨机 Ed25519 验签刷新、重启重连态、简化分享状态与远端异常原因展示，以及共享 Notion「工作台数据」定名、唯一维护端与三端提醒（GAP-37 / GAP-38）。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.15",
+      "assets": {
+        "win-x64": {
+          "build": "ef2a50110b075176f5fdbd41",
+          "fileName": "WorkbenchAssistant-0.0.15-ef2a50110b075176f5fdbd41-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.15/WorkbenchAssistant-0.0.15-ef2a50110b075176f5fdbd41-win-x64-Setup.exe",
+          "sha256": "57fea916018286be0fff8573c2beb688171e09f676f5da768d387c2703e40e4a",
+          "size": 207055455
+        }
+      }
     }
   ]
 }
