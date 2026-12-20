@@ -242,6 +242,24 @@
           "size": 209569316
         }
       }
+    },
+    {
+      "version": "0.0.19",
+      "tag": "i-Workbench-v0.0.19",
+      "commit": "ebac3d50a217783196daa3b2958f7d3dbd4043f8",
+      "ledger": 5,
+      "publishedAt": "2026-12-20T13:17:15.481Z",
+      "notes": "数字工坊九套场景休整区与第 9 套暖光休整工坊方案 A（PR #93）",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.19",
+      "assets": {
+        "win-x64": {
+          "build": "c89ca4fc04534fff3d7497bc",
+          "fileName": "WorkbenchAssistant-0.0.19-c89ca4fc04534fff3d7497bc-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.19/WorkbenchAssistant-0.0.19-c89ca4fc04534fff3d7497bc-win-x64-Setup.exe",
+          "sha256": "c7bf975f0f4c8ab2770a54871d76e15841dfa1fa52c86a5e1be66e0f7090f0f3",
+          "size": 207208543
+        }
+      }
     }
   ]
 }
