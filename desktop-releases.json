@@ -267,6 +267,24 @@
           "size": 210183536
         }
       }
+    },
+    {
+      "version": "0.0.20",
+      "tag": "i-Workbench-v0.0.20",
+      "commit": "36c0f587b8acd8205523cdc925735ba480612eab",
+      "ledger": 6,
+      "publishedAt": "2026-12-20T15:50:42.328Z",
+      "notes": "WT-2: 核心账本 v6 业务字段明文迁移（含无损自动解密与恢复点保护）、165 跨端管理权限收口与 165/166 共享会话任务后端（兼容现行 Orca 插件 1.3.8）",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.20",
+      "assets": {
+        "win-x64": {
+          "build": "b8be716c6573c2ef8116bde2",
+          "fileName": "WorkbenchAssistant-0.0.20-b8be716c6573c2ef8116bde2-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.20/WorkbenchAssistant-0.0.20-b8be716c6573c2ef8116bde2-win-x64-Setup.exe",
+          "sha256": "f19adcf1f3255a226762a9e10607a52ae83382fd3dfd4c4c8572abc0933fd501",
+          "size": 207216223
+        }
+      }
     }
   ]
 }
