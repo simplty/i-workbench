@@ -199,6 +199,24 @@
           "size": 207058015
         }
       }
+    },
+    {
+      "version": "0.0.17",
+      "tag": "i-Workbench-v0.0.17",
+      "commit": "4a740467540bdc887216ecdbda2353aaa5b5a26d",
+      "ledger": 5,
+      "publishedAt": "2026-12-20T07:22:59.481Z",
+      "notes": "i-Workbench 0.0.17：支持在「提供父级 Page URL」下点击「创建 / 更新 Database」保留已有数据库并增量补建「工作台数据」及缺失字段/关联与唯一维护端记录，修复非维护端门禁与双适配器回填一致性。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.17",
+      "assets": {
+        "win-x64": {
+          "build": "15656da821f53838cd19dac2",
+          "fileName": "WorkbenchAssistant-0.0.17-15656da821f53838cd19dac2-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.17/WorkbenchAssistant-0.0.17-15656da821f53838cd19dac2-win-x64-Setup.exe",
+          "sha256": "e32f9969396be9b09cc01163e384462c4a75105e3243c6fa058a393059793e10",
+          "size": 207061087
+        }
+      }
     }
   ]
 }
