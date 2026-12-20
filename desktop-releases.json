@@ -217,6 +217,24 @@
           "size": 207061087
         }
       }
+    },
+    {
+      "version": "0.0.18",
+      "tag": "i-Workbench-v0.0.18",
+      "commit": "43a54047c351ad4bd606937d224fe0feedd1a76e",
+      "ledger": 5,
+      "publishedAt": "2026-12-20T12:45:44.633Z",
+      "notes": "新增开发测试与正式运行并行隔离通道（dev 通道 · GAP-41），支持统一 dev/profile 路径与端口隔离、dev 桌面助手源码直启与更新硬护栏、网页 DEV 角标及 dev:start/desktop/reset/clone-prod 脚本。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.18",
+      "assets": {
+        "win-x64": {
+          "build": "b7ff747704a13e1cd822f246",
+          "fileName": "WorkbenchAssistant-0.0.18-b7ff747704a13e1cd822f246-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.18/WorkbenchAssistant-0.0.18-b7ff747704a13e1cd822f246-win-x64-Setup.exe",
+          "sha256": "5f1842815e560e1f4e926ff462c579280361831a5b31f34a6ba7edc918386935",
+          "size": 207068767
+        }
+      }
     }
   ]
 }
