@@ -159,6 +159,32 @@
         "resume-terminal",
         "private-transfer"
       ]
+    },
+    {
+      "version": "1.3.6",
+      "tag": "v1.3.6",
+      "minOrca": "1.4.310",
+      "commit": "328ee6764a84c5a5f01bcfc36bfae918bc06de82",
+      "contentHash": "414a33b561fcf3b498945e438bb59c9708533a22521b73b105eaa1d91456c11d",
+      "protocol": 2,
+      "permissions": [
+        "agent:launch",
+        "agent:read",
+        "storage:own",
+        "workspace:read"
+      ],
+      "capabilities": [
+        "presence",
+        "note",
+        "one-shot",
+        "model-choice",
+        "next-step",
+        "round-wait",
+        "draft-check",
+        "session-bookmark",
+        "resume-terminal",
+        "private-transfer"
+      ]
     }
   ]
 }
