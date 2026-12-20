@@ -42,6 +42,19 @@
           <button type="button" id="unadded-secondary" class="state-secondary" hidden></button>
         </div>
       </aside>
+      <aside id="notion-notice-bar" class="notion-notice-bar" role="status" aria-live="polite" hidden>
+        <div class="row notion-notice-head">
+          <span class="notion-notice-title">
+            <span class="notion-notice-dot" aria-hidden="true"></span>
+            <span id="notion-notice-title"></span>
+          </span>
+          <button type="button" id="notion-notice-action"></button>
+        </div>
+        <details id="notion-notice-details" class="notion-notice-details">
+          <summary id="notion-notice-summary"></summary>
+          <p id="notion-notice-detail"></p>
+        </details>
+      </aside>
       <div id="cards" hidden>
         <aside id="ask" hidden><strong>需要你拍板</strong><p class="text"></p></aside>
         <div id="title"></div>
