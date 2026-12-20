@@ -138,6 +138,24 @@
           "size": 211983123
         }
       }
+    },
+    {
+      "version": "0.0.14",
+      "tag": "i-Workbench-v0.0.14",
+      "commit": "dc3d1437e57702bba782d16a97f87fa006e02d89",
+      "ledger": 5,
+      "publishedAt": "2026-12-20T04:44:08.391Z",
+      "notes": "本地工作空间 Orca 身份运行期热刷新与停机防死锁；跨机 Ed25519 验签刷新远端主机身份；重启排空期展示重连态；取消界面仅查看/可编辑区分并展示远端停写原因；优化插件只读空态提示。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.14",
+      "assets": {
+        "win-x64": {
+          "build": "88804b050e88eb57f5817bfc",
+          "fileName": "WorkbenchAssistant-0.0.14-88804b050e88eb57f5817bfc-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.14/WorkbenchAssistant-0.0.14-88804b050e88eb57f5817bfc-win-x64-Setup.exe",
+          "sha256": "e7f800c6b6bc74568eb98a29693a43f6e77c06ab3f9c0d96d691096ec65f69e0",
+          "size": 207037535
+        }
+      }
     }
   ]
 }
