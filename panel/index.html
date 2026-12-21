@@ -10,7 +10,7 @@
   </head>
   <body>
     <header>
-      <div id="sessions" class="strip" role="group" aria-label="本工作区会话" hidden></div>
+      <div id="sessions" class="strip h-scroll-fade" role="group" aria-label="本工作区会话" hidden></div>
       <div class="row" id="headline">
         <h1>i-Workbench Orca 插件</h1>
         <span class="pill" id="running" hidden></span>
@@ -32,17 +32,16 @@
         <span role="status"></span>
         <button type="button">重新检查</button>
       </div>
-      <nav aria-label="会话章节" id="sections" class="strip" hidden></nav>
-    </header>
-    <main>
-      <p role="status" id="empty">正在读取当前工作区…</p>
-      <aside id="unadded-card" class="state-card" hidden aria-live="polite">
-        <strong id="unadded-title"></strong>
-        <p id="unadded-desc"></p>
-        <div class="row state-actions">
-          <button type="button" id="unadded-action" class="submit"></button>
-          <button type="button" id="unadded-secondary" class="state-secondary" hidden></button>
+      <aside id="reconnect-bar" class="reconnect-bar" role="status" aria-live="polite" hidden>
+        <div class="row reconnect-head">
+          <span class="reconnect-dot" aria-hidden="true"></span>
+          <span id="reconnect-text" class="reconnect-text"></span>
+          <button type="button" id="reconnect-now">立即重连</button>
         </div>
+        <details id="reconnect-details" class="reconnect-details">
+          <summary>查看连接与草稿保护说明</summary>
+          <p id="reconnect-detail-text"></p>
+        </details>
       </aside>
       <aside id="notion-notice-bar" class="notion-notice-bar" role="status" aria-live="polite" hidden>
         <div class="row notion-notice-head">
@@ -57,19 +56,20 @@
           <p id="notion-notice-detail"></p>
         </details>
       </aside>
+      <nav aria-label="会话章节" id="sections" class="strip h-scroll-fade" hidden></nav>
+    </header>
+    <main>
+      <p role="status" id="empty">正在读取当前工作区…</p>
+      <aside id="unadded-card" class="state-card" hidden aria-live="polite">
+        <strong id="unadded-title"></strong>
+        <p id="unadded-desc"></p>
+        <div class="row state-actions">
+          <button type="button" id="unadded-action" class="submit"></button>
+          <button type="button" id="unadded-secondary" class="state-secondary" hidden></button>
+        </div>
+      </aside>
       <div id="cards" hidden>
         <aside id="ask" hidden><strong>需要你拍板</strong><p class="text"></p></aside>
-        <aside id="reconnect-bar" class="reconnect-bar" role="status" aria-live="polite" hidden>
-          <div class="row reconnect-head">
-            <span class="reconnect-dot" aria-hidden="true"></span>
-            <span id="reconnect-text" class="reconnect-text"></span>
-            <button type="button" id="reconnect-now">立即重连</button>
-          </div>
-          <details id="reconnect-details" class="reconnect-details">
-            <summary>查看连接与草稿保护说明</summary>
-            <p id="reconnect-detail-text"></p>
-          </details>
-        </aside>
         <section id="purpose" class="focus-card" data-section="目的"></section>
         <section id="owner" class="sec-card owner-card" data-section="归属" data-collapsed="true">
           <div class="owner-head-bar">
@@ -124,6 +124,7 @@
             <div id="planB"></div>
           </div>
         </section>
+        <div class="sec-divider-label">关系与背景</div>
         <details id="links" data-section="上下游">
           <summary>上下游 <span></span></summary>
           <div></div>
