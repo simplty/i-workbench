@@ -366,6 +366,24 @@
           "size": 210603855
         }
       }
+    },
+    {
+      "version": "0.0.24",
+      "tag": "i-Workbench-v0.0.24",
+      "commit": "94c38671d9c8303ba31101223d4b8094c1f94d67",
+      "ledger": 8,
+      "publishedAt": "2026-12-21T14:06:21.139Z",
+      "notes": "i-Workbench 与本机工作台同启同停、整套重启及更新核验文案优化",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.24",
+      "assets": {
+        "win-x64": {
+          "build": "824872728f33dd5841b40e75",
+          "fileName": "WorkbenchAssistant-0.0.24-824872728f33dd5841b40e75-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.24/WorkbenchAssistant-0.0.24-824872728f33dd5841b40e75-win-x64-Setup.exe",
+          "sha256": "431b7d62607d6663e4140da5787a522afa54f5c043505e84d75fffef9ee4c5ec",
+          "size": 207484511
+        }
+      }
     }
   ]
 }
