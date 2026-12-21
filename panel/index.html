@@ -26,6 +26,8 @@
           <button type="button" popovertarget="pending" popovertargetaction="hide">重新检查</button>
         </div>
       </div>
+      <div id="head-feedback" class="head-feedback" role="status" aria-live="polite" hidden></div>
+      <section id="title-rename-panel" class="title-rename-panel" aria-label="修改会话名称" hidden></section>
       <div class="row notice" id="connection" hidden>
         <span role="status"></span>
         <button type="button">重新检查</button>
@@ -57,7 +59,6 @@
       </aside>
       <div id="cards" hidden>
         <aside id="ask" hidden><strong>需要你拍板</strong><p class="text"></p></aside>
-        <div id="title"></div>
         <aside id="reconnect-bar" class="reconnect-bar" role="status" aria-live="polite" hidden>
           <div class="row reconnect-head">
             <span class="reconnect-dot" aria-hidden="true"></span>
