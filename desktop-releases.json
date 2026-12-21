@@ -317,6 +317,24 @@
           "size": 211023166
         }
       }
+    },
+    {
+      "version": "0.0.22",
+      "tag": "i-Workbench-v0.0.22",
+      "commit": "7cce0990547f9f8039efcab83268d09f7b7fdac9",
+      "ledger": 7,
+      "publishedAt": "2026-12-21T03:22:36.794Z",
+      "notes": "WT-5A: 新增独立异步任务引擎 packages/async-task-mcp、桌面端伴随托管（4325/14325）、外部 MCP 调度器并发化（#85）及外挂仓库监听扫描合并防堆积修复（#101）",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.22",
+      "assets": {
+        "win-x64": {
+          "build": "288c202c9a8727cb19a704ed",
+          "fileName": "WorkbenchAssistant-0.0.22-288c202c9a8727cb19a704ed-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.22/WorkbenchAssistant-0.0.22-288c202c9a8727cb19a704ed-win-x64-Setup.exe",
+          "sha256": "fe9ad5c7b9cb80fa7ee282a13e528f4d2bb19d522e7f34c37a1ff1228e4859de",
+          "size": 207378015
+        }
+      }
     }
   ]
 }
