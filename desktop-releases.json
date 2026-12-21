@@ -416,6 +416,24 @@
           "size": 211133128
         }
       }
+    },
+    {
+      "version": "0.0.26",
+      "tag": "i-Workbench-v0.0.26",
+      "commit": "3711173f323b3ca03387d08397dca1960b39615c",
+      "ledger": 8,
+      "publishedAt": "2026-12-21T17:42:32.065Z",
+      "notes": "退役 companion.json 本机工作区白名单残留（零改库、不设黑名单），设置页与收件箱同步清理过时准入提示",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.26",
+      "assets": {
+        "darwin-arm64": {
+          "build": "7d5c671daaa492904390c2ea",
+          "fileName": "WorkbenchAssistant-0.0.26-7d5c671daaa492904390c2ea-darwin-arm64.dmg",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.26/WorkbenchAssistant-0.0.26-7d5c671daaa492904390c2ea-darwin-arm64.dmg",
+          "sha256": "b7c66104efb7292ba0849a3865b3a78e79220566d6a0f2097bed7a7d1e5c94e5",
+          "size": 210281859
+        }
+      }
     }
   ]
 }
