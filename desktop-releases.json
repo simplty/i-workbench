@@ -333,6 +333,13 @@
           "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.22/WorkbenchAssistant-0.0.22-288c202c9a8727cb19a704ed-win-x64-Setup.exe",
           "sha256": "fe9ad5c7b9cb80fa7ee282a13e528f4d2bb19d522e7f34c37a1ff1228e4859de",
           "size": 207378015
+        },
+        "darwin-arm64": {
+          "build": "14633c5d93ce37bf69ae0718",
+          "fileName": "WorkbenchAssistant-0.0.22-14633c5d93ce37bf69ae0718-darwin-arm64.dmg",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.22/WorkbenchAssistant-0.0.22-14633c5d93ce37bf69ae0718-darwin-arm64.dmg",
+          "sha256": "047e3f251c1a9191616d15c63b6ba3315a063143ee25e2a84846c66872a308c2",
+          "size": 208486283
         }
       }
     }
