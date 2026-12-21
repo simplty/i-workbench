@@ -391,6 +391,24 @@
           "size": 212491553
         }
       }
+    },
+    {
+      "version": "0.0.25",
+      "tag": "i-Workbench-v0.0.25",
+      "commit": "051e0e723fa8284dd3027372223a2cdedd0b5b4d",
+      "ledger": 8,
+      "publishedAt": "2026-12-21T14:39:40.727Z",
+      "notes": "GAP-43 follow-up: fix active session rename verification and distinct failure messages (with PR #105 desktop lifecycle)",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.25",
+      "assets": {
+        "win-x64": {
+          "build": "ebad1821a8f87575d0c21b86",
+          "fileName": "WorkbenchAssistant-0.0.25-ebad1821a8f87575d0c21b86-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.25/WorkbenchAssistant-0.0.25-ebad1821a8f87575d0c21b86-win-x64-Setup.exe",
+          "sha256": "c6abb0e0283db7c813e7f057506f063884cb4ea610bbd3da6458929b3868c6e2",
+          "size": 207485535
+        }
+      }
     }
   ]
 }
