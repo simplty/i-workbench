@@ -426,6 +426,13 @@
       "notes": "退役 companion.json 本机工作区白名单残留（零改库、不设黑名单），设置页与收件箱同步清理过时准入提示",
       "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.26",
       "assets": {
+        "win-x64": {
+          "build": "9a0ed2bc99902c274fb0ac02",
+          "fileName": "WorkbenchAssistant-0.0.26-9a0ed2bc99902c274fb0ac02-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.26/WorkbenchAssistant-0.0.26-9a0ed2bc99902c274fb0ac02-win-x64-Setup.exe",
+          "sha256": "50f04ad70de1cde831cac5fb5c26be05618c87704306e8011964456cdbe76a8a",
+          "size": 207485023
+        },
         "darwin-arm64": {
           "build": "7d5c671daaa492904390c2ea",
           "fileName": "WorkbenchAssistant-0.0.26-7d5c671daaa492904390c2ea-darwin-arm64.dmg",
