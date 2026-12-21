@@ -342,6 +342,23 @@
           "size": 208486283
         }
       }
+    },
+    {
+      "version": "0.0.23",
+      "tag": "i-Workbench-v0.0.23",
+      "commit": "8d4a1eb846e05bd9b23e6b772dc825c63fc6a362",
+      "ledger": 8,
+      "publishedAt": "2026-12-21T12:00:21.610Z",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.23",
+      "assets": {
+        "win-x64": {
+          "build": "85893ef9a430a9e1c760baae",
+          "fileName": "WorkbenchAssistant-0.0.23-85893ef9a430a9e1c760baae-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.23/WorkbenchAssistant-0.0.23-85893ef9a430a9e1c760baae-win-x64-Setup.exe",
+          "sha256": "e494f70c4c711a1c0e86e38f62ac89263aab72af2e8f862d62d45154869df144",
+          "size": 207474783
+        }
+      }
     }
   ]
 }
