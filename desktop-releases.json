@@ -759,6 +759,24 @@
           "size": 210871117
         }
       }
+    },
+    {
+      "version": "0.0.40",
+      "tag": "i-Workbench-v0.0.40",
+      "commit": "283d12e0a419c9177ffd4c366bbe4a4a377b47f8",
+      "ledger": 10,
+      "publishedAt": "2026-12-22T16:29:47.676Z",
+      "notes": "GAP-49 Wave 4（v0.0.40）：完成设置双栏 TOC 外壳与 10 项分区卡片统一、Orca Bot 目录与 5-Tab 抽屉打磨及去重、自动化子页融入，以及公共资料全高双栏与 5 款内置插件、整理弹窗全面对齐。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.40",
+      "assets": {
+        "win-x64": {
+          "build": "0cc3420f06c1d29a9d71fd6d",
+          "fileName": "WorkbenchAssistant-0.0.40-0cc3420f06c1d29a9d71fd6d-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.40/WorkbenchAssistant-0.0.40-0cc3420f06c1d29a9d71fd6d-win-x64-Setup.exe",
+          "sha256": "9c01eee08a334c7b8e8e975f1219a11aa32b22027b8616bb6c99248a9f7e9df1",
+          "size": 207671392
+        }
+      }
     }
   ]
 }
