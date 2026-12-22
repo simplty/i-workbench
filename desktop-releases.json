@@ -559,6 +559,24 @@
           "size": 211486451
         }
       }
+    },
+    {
+      "version": "0.0.32",
+      "tag": "i-Workbench-v0.0.32",
+      "commit": "dfdd03b0b78fa68422e0ba142a74350e8c8fec36",
+      "ledger": 9,
+      "publishedAt": "2026-12-22T05:35:14.850Z",
+      "notes": "GAP-49 Wave 0: Scheme B risk-tiered session decisions, legacy zombie red-bar self-healing, and two-category top-bar receipt actions",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.32",
+      "assets": {
+        "win-x64": {
+          "build": "04a85d901c7425d7a64b19a6",
+          "fileName": "WorkbenchAssistant-0.0.32-04a85d901c7425d7a64b19a6-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.32/WorkbenchAssistant-0.0.32-04a85d901c7425d7a64b19a6-win-x64-Setup.exe",
+          "sha256": "90e7c5e5b170874d0f01de49abc0afeadbf4352eaf4a3ef5017739ab87551d2b",
+          "size": 207536735
+        }
+      }
     }
   ]
 }
