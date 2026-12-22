@@ -784,6 +784,24 @@
           "size": 211957927
         }
       }
+    },
+    {
+      "version": "0.0.41",
+      "tag": "i-Workbench-v0.0.41",
+      "commit": "12f7aa86aae0a0901bb29970ec3a8017d785b7ba",
+      "ledger": 10,
+      "publishedAt": "2026-12-22T18:25:43.954Z",
+      "notes": "v0.0.41: 修复运行中会话 scene 高频失效打断 AI 生成，草稿型目的与任务名跨过状态/回复/标题波动",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.41",
+      "assets": {
+        "win-x64": {
+          "build": "983ab5dd30e1185d65b4992e",
+          "fileName": "WorkbenchAssistant-0.0.41-983ab5dd30e1185d65b4992e-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.41/WorkbenchAssistant-0.0.41-983ab5dd30e1185d65b4992e-win-x64-Setup.exe",
+          "sha256": "cf0b4b69373d062ad881c11fb8f790137bd7a49baee81cb09026e5501054b4c7",
+          "size": 207671904
+        }
+      }
     }
   ]
 }
