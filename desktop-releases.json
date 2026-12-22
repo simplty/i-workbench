@@ -684,6 +684,24 @@
           "size": 211433160
         }
       }
+    },
+    {
+      "version": "0.0.37",
+      "tag": "i-Workbench-v0.0.37",
+      "commit": "7cd772d78755ddd6b669c17c277f6069071ea7c8",
+      "ledger": 10,
+      "publishedAt": "2026-12-22T12:01:57.523Z",
+      "notes": "GAP-53: 新增 7 项会话 MCP 工具、跨会话定位与风险分级默认开关",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.37",
+      "assets": {
+        "win-x64": {
+          "build": "079a3aa4d712c0d2a8f521eb",
+          "fileName": "WorkbenchAssistant-0.0.37-079a3aa4d712c0d2a8f521eb-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.37/WorkbenchAssistant-0.0.37-079a3aa4d712c0d2a8f521eb-win-x64-Setup.exe",
+          "sha256": "38d5a91491c193f6f2e15de3c38650c4a2d489fc970d841e67f7d57b0cf20825",
+          "size": 207620704
+        }
+      }
     }
   ]
 }
