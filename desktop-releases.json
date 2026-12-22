@@ -584,6 +584,24 @@
           "size": 211673911
         }
       }
+    },
+    {
+      "version": "0.0.33",
+      "tag": "i-Workbench-v0.0.33",
+      "commit": "37735e7194c3497ec1f46941d687e900a035a251",
+      "ledger": 9,
+      "publishedAt": "2026-12-22T06:49:24.050Z",
+      "notes": "热修 dev 通道 sessionAuthority 与写副作用隔离、dev:clone-prod 本地主机身份一致性、planTitleSync 防叠号与 title_raw 自愈",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.33",
+      "assets": {
+        "win-x64": {
+          "build": "2d69055aba8caa62f214cb43",
+          "fileName": "WorkbenchAssistant-0.0.33-2d69055aba8caa62f214cb43-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.33/WorkbenchAssistant-0.0.33-2d69055aba8caa62f214cb43-win-x64-Setup.exe",
+          "sha256": "dea69a83837c6a09521f73ad27b2904d47d8e4ee133aaaf39ac06a5da583a158",
+          "size": 207537759
+        }
+      }
     }
   ]
 }
