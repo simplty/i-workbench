@@ -466,6 +466,24 @@
           "size": 211057019
         }
       }
+    },
+    {
+      "version": "0.0.28",
+      "tag": "i-Workbench-v0.0.28",
+      "commit": "fda60901d739356ffd272fb11eb67b62119cfe18",
+      "ledger": 8,
+      "publishedAt": "2026-12-22T04:00:06.575Z",
+      "notes": "GAP-48 (#108): 服务端权威会话发现与冠名、统一 SSE 实时推送与多服务器编号水位同步",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.28",
+      "assets": {
+        "win-x64": {
+          "build": "948166c491a82e76de6581f2",
+          "fileName": "WorkbenchAssistant-0.0.28-948166c491a82e76de6581f2-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.28/WorkbenchAssistant-0.0.28-948166c491a82e76de6581f2-win-x64-Setup.exe",
+          "sha256": "bbbf8b2e18cf94fe3c571f4f9773cd36518394b7fcfb1867a40eddd0bad8ea3c",
+          "size": 207523423
+        }
+      }
     }
   ]
 }
