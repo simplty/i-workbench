@@ -659,6 +659,24 @@
           "size": 210728918
         }
       }
+    },
+    {
+      "version": "0.0.36",
+      "tag": "i-Workbench-v0.0.36",
+      "commit": "4cee8844907e9871b040a290127a71b3f9514b94",
+      "ledger": 10,
+      "publishedAt": "2026-12-22T08:41:05.419Z",
+      "notes": "GAP-49 Wave 1: 全站设计系统底座、全宽 44px 顶栏、冷静左栏、代理路由/横幅修复、#hosts 无障碍修复、Ctrl+K 分组富搜索、统一 SidePanel 与跨实体完整面板、GAP-42 反馈底座、SearchablePicker 方案 C、ResizableTable 及显性界面修复",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.36",
+      "assets": {
+        "win-x64": {
+          "build": "9cbbe6d5897d9f951cb2f626",
+          "fileName": "WorkbenchAssistant-0.0.36-9cbbe6d5897d9f951cb2f626-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.36/WorkbenchAssistant-0.0.36-9cbbe6d5897d9f951cb2f626-win-x64-Setup.exe",
+          "sha256": "46c09fe1b0955740ca966ad671feac3ee222ccf6364560125c093fc3edd31175",
+          "size": 207603296
+        }
+      }
     }
   ]
 }
