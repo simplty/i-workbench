@@ -809,6 +809,24 @@
           "size": 211049800
         }
       }
+    },
+    {
+      "version": "0.0.42",
+      "tag": "i-Workbench-v0.0.42",
+      "commit": "51b422acd5db2ca55ebc09ba40ae9b1667c6bc62",
+      "ledger": 11,
+      "publishedAt": "2026-12-22T19:02:05.817Z",
+      "notes": "GAP-54：全端会话「下一步」极简化为单行、核心账本无损升级 v11（55→54 表）与工作台 MCP 收口为 34 项",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.42",
+      "assets": {
+        "win-x64": {
+          "build": "11c5e7098de14525485e4e04",
+          "fileName": "WorkbenchAssistant-0.0.42-11c5e7098de14525485e4e04-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.42/WorkbenchAssistant-0.0.42-11c5e7098de14525485e4e04-win-x64-Setup.exe",
+          "sha256": "8d8339a3cb07fe53a66608083aded592c5ca9cd7d9508cee97f0a80688458f59",
+          "size": 207660128
+        }
+      }
     }
   ]
 }
