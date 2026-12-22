@@ -834,6 +834,24 @@
           "size": 212138361
         }
       }
+    },
+    {
+      "version": "0.0.43",
+      "tag": "i-Workbench-v0.0.43",
+      "commit": "c6a9edad3d64b99ddf13837b30117e534d9d7c67",
+      "ledger": 11,
+      "publishedAt": "2026-12-22T22:50:04.620Z",
+      "notes": "Wave 1 架构清旧：单一本地工作空间、0600 明文凭据与双向防呆守卫、纯本地 MCP 链路及插件零远端 CLI 与 5 秒冷静期",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.43",
+      "assets": {
+        "win-x64": {
+          "build": "15ce7d72b4885621110c8d0c",
+          "fileName": "WorkbenchAssistant-0.0.43-15ce7d72b4885621110c8d0c-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.43/WorkbenchAssistant-0.0.43-15ce7d72b4885621110c8d0c-win-x64-Setup.exe",
+          "sha256": "b1c7cfc9bb8433ae26cf5989ab37fa6f3aff7c7f41dcbb9aafe5062e09c0c4d5",
+          "size": 207581280
+        }
+      }
     }
   ]
 }
