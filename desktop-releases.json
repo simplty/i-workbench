@@ -734,6 +734,24 @@
           "size": 210955241
         }
       }
+    },
+    {
+      "version": "0.0.39",
+      "tag": "i-Workbench-v0.0.39",
+      "commit": "c3a1abbafbf446764585ad9b9a0aa28b97da24bf",
+      "ledger": 10,
+      "publishedAt": "2026-12-22T14:48:04.591Z",
+      "notes": "GAP-49 Wave 3：会话 / 目标 / 项目 / 收件深度调度与治理页 UI & UX 对齐（三责任轻重自适应会话处理台与 6 态顶层气泡、CF-09「待处理」口径、CF-07 独立执行过滤、目标罗盘非 nth-child 语义配色、项目双段进度条与单框阶段编辑、收件 CF-03 建目录后编辑与一步留存/放弃）",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.39",
+      "assets": {
+        "win-x64": {
+          "build": "15c50cf6e9ca835ca2934844",
+          "fileName": "WorkbenchAssistant-0.0.39-15c50cf6e9ca835ca2934844-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.39/WorkbenchAssistant-0.0.39-15c50cf6e9ca835ca2934844-win-x64-Setup.exe",
+          "sha256": "7ce7324f9952ba5fa277f3cf15335ba4dbe5650d625ee67c44be9f385dd9aa9c",
+          "size": 207660640
+        }
+      }
     }
   ]
 }
