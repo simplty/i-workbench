@@ -484,6 +484,24 @@
           "size": 207523423
         }
       }
+    },
+    {
+      "version": "0.0.29",
+      "tag": "i-Workbench-v0.0.29",
+      "commit": "e02d1103373b58c1f462b75160b15aaa815c3148",
+      "ledger": 8,
+      "publishedAt": "2026-12-22T04:26:51.422Z",
+      "notes": "修复桌面助手代理 30 秒硬超时截断长耗时请求（如 AI 生成目的/匹配）及超时误判离线问题，区分 504 超时与 503 断线并支持客户端断开取消上游。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.29",
+      "assets": {
+        "win-x64": {
+          "build": "ba3100642333baaf5fcc9037",
+          "fileName": "WorkbenchAssistant-0.0.29-ba3100642333baaf5fcc9037-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.29/WorkbenchAssistant-0.0.29-ba3100642333baaf5fcc9037-win-x64-Setup.exe",
+          "sha256": "b5972ffc26530a85a139537f00eef32b121759cb44e0e1ed53a4e505d647583c",
+          "size": 207526495
+        }
+      }
     }
   ]
 }
