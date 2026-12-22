@@ -709,6 +709,24 @@
           "size": 210028091
         }
       }
+    },
+    {
+      "version": "0.0.38",
+      "tag": "i-Workbench-v0.0.38",
+      "commit": "260d483f8095c2c206dd6963dc57b3dbde95dca7",
+      "ledger": 10,
+      "publishedAt": "2026-12-22T12:14:18.624Z",
+      "notes": "GAP-49 Wave 2：数字工坊 / 聚焦 / 任务高频核心页 UI & UX 对齐（标牌降噪与 9 套深色场景、聚焦 08:00-24:00 日标尺与统一右栏、任务语义徽标与整卡拖拽）",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.38",
+      "assets": {
+        "win-x64": {
+          "build": "c758e8ca58184ad6a2cb4b24",
+          "fileName": "WorkbenchAssistant-0.0.38-c758e8ca58184ad6a2cb4b24-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.38/WorkbenchAssistant-0.0.38-c758e8ca58184ad6a2cb4b24-win-x64-Setup.exe",
+          "sha256": "e1028010262a58a640e9dc72085c29b0290e998da0dacc7fc66792d7c917e8c5",
+          "size": 207635552
+        }
+      }
     }
   ]
 }
