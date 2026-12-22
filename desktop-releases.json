@@ -509,6 +509,24 @@
           "size": 211028824
         }
       }
+    },
+    {
+      "version": "0.0.30",
+      "tag": "i-Workbench-v0.0.30",
+      "commit": "9b97a106f88511f647b8ad591450d61b6b30c10e",
+      "ledger": 8,
+      "publishedAt": "2026-12-22T04:51:30.128Z",
+      "notes": "fix(mcp,desktop): Antigravity 新路径 ~/.gemini/config/mcp_config.json 与 0 字节空 JSON 兼容，以及桌面安装版跨版本稳定 mcp-bridge 入口",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.30",
+      "assets": {
+        "win-x64": {
+          "build": "150d70b731fa5f87c18aead5",
+          "fileName": "WorkbenchAssistant-0.0.30-150d70b731fa5f87c18aead5-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.30/WorkbenchAssistant-0.0.30-150d70b731fa5f87c18aead5-win-x64-Setup.exe",
+          "sha256": "18440df20befd15db9f7afb237f871fd3e45ab30c1f3235cd0dc579375104abf",
+          "size": 207528543
+        }
+      }
     }
   ]
 }
