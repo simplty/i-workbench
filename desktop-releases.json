@@ -634,6 +634,24 @@
           "size": 210826549
         }
       }
+    },
+    {
+      "version": "0.0.35",
+      "tag": "i-Workbench-v0.0.35",
+      "commit": "4ef6e519e9a895b612a8fd4503761f2ca8a75e5c",
+      "ledger": 10,
+      "publishedAt": "2026-12-22T08:22:24.544Z",
+      "notes": "GAP-52: 本地工作空间模式 mcp-bridge 适配、脱敏诊断及新工作空间 MCP 令牌自动初始化",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.35",
+      "assets": {
+        "win-x64": {
+          "build": "ccc192e73489649da54d4ae7",
+          "fileName": "WorkbenchAssistant-0.0.35-ccc192e73489649da54d4ae7-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.35/WorkbenchAssistant-0.0.35-ccc192e73489649da54d4ae7-win-x64-Setup.exe",
+          "sha256": "ec02aee4d0f73956cbbc118cdc2fa5dbb384afac8b7aaf07066a8c999305c0d6",
+          "size": 207594592
+        }
+      }
     }
   ]
 }
