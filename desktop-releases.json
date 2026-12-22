@@ -609,6 +609,24 @@
           "size": 211561327
         }
       }
+    },
+    {
+      "version": "0.0.34",
+      "tag": "i-Workbench-v0.0.34",
+      "commit": "22a3026013e2dab89ac581dfca5702c161e56b20",
+      "ledger": 10,
+      "publishedAt": "2026-12-22T07:42:00.477Z",
+      "notes": "v0.0.34: 统一双机自动化管理（GAP-35 / #96：核心账本 v10 与索引 v2、共享双机 Orca CLI 适配器、任务列表「会话 / 自动化」合并列与全站联动、28 项对外 MCP 工具与飞书第 5 类告警开关）",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.34",
+      "assets": {
+        "win-x64": {
+          "build": "2d938b1ebd0e3deac4a1aea9",
+          "fileName": "WorkbenchAssistant-0.0.34-2d938b1ebd0e3deac4a1aea9-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.34/WorkbenchAssistant-0.0.34-2d938b1ebd0e3deac4a1aea9-win-x64-Setup.exe",
+          "sha256": "4c9e6f526cd59a68e12d3d1afded22c18ada66f9c163203f0ac9cd1049c21ab4",
+          "size": 207592032
+        }
+      }
     }
   ]
 }
