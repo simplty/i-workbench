@@ -534,6 +534,24 @@
           "size": 213332611
         }
       }
+    },
+    {
+      "version": "0.0.31",
+      "tag": "i-Workbench-v0.0.31",
+      "commit": "40010e94e3cfe46cc97d3c6ce17aa07a0d5d1152",
+      "ledger": 9,
+      "publishedAt": "2026-12-22T05:13:31.340Z",
+      "notes": "GAP-50 主调度会话标识（❖ 优先前缀、插件主调度 Tab、Web 卡片/详情/拍板台切换）与核心账本 v9",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/i-Workbench-v0.0.31",
+      "assets": {
+        "win-x64": {
+          "build": "87fdd4353101b6133daac023",
+          "fileName": "WorkbenchAssistant-0.0.31-87fdd4353101b6133daac023-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/i-Workbench-v0.0.31/WorkbenchAssistant-0.0.31-87fdd4353101b6133daac023-win-x64-Setup.exe",
+          "sha256": "eb4cb59ff073515cf5721c41c6c710d1cdc802421c2f1a684d0084934bb650fa",
+          "size": 207532127
+        }
+      }
     }
   ]
 }
