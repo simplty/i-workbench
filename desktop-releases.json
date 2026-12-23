@@ -984,6 +984,24 @@
           "size": 212277429
         }
       }
+    },
+    {
+      "version": "0.0.49",
+      "tag": "iworkbench-v0.0.49",
+      "commit": "1258932b50c63661fd5b044cbe912a85c5312e09",
+      "ledger": 12,
+      "publishedAt": "2026-12-23T13:00:31.999Z",
+      "notes": "兼容旧版云盘占位的折行路径，保留文件名中的特殊空格和标点。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.49",
+      "assets": {
+        "win-x64": {
+          "build": "b504c64ea0cfda357ae760a9",
+          "fileName": "iworkbench-0.0.49-b504c64ea0cfda357ae760a9-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.49/iworkbench-0.0.49-b504c64ea0cfda357ae760a9-win-x64-Setup.exe",
+          "sha256": "2bdc1a53468a1f385a87a0a87b8cc20ef2c7fdf690f080f6bd3f3e43310aaeba",
+          "size": 207625304
+        }
+      }
     }
   ]
 }
