@@ -859,6 +859,24 @@
           "size": 212190055
         }
       }
+    },
+    {
+      "version": "0.0.44",
+      "tag": "iworkbench-v0.0.44",
+      "commit": "12fd151beef0b9288309c24810bd168a1ac97c83",
+      "ledger": 11,
+      "publishedAt": "2026-12-23T00:44:55.174Z",
+      "notes": "iworkbench 波次 2：全端更名 iworkbench、平滑迁移、x-iworkbench-* 协议头与新插件通道",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.44",
+      "assets": {
+        "win-x64": {
+          "build": "b86fbedb883887c8e2f379c9",
+          "fileName": "iworkbench-0.0.44-b86fbedb883887c8e2f379c9-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.44/iworkbench-0.0.44-b86fbedb883887c8e2f379c9-win-x64-Setup.exe",
+          "sha256": "a1ce0c5c525f753a2ff8fe215939820255145913fbfd686e3c24397fd04956b7",
+          "size": 207586904
+        }
+      }
     }
   ]
 }
