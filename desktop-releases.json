@@ -909,6 +909,24 @@
           "size": 210150460
         }
       }
+    },
+    {
+      "version": "0.0.46",
+      "tag": "iworkbench-v0.0.46",
+      "commit": "98ffc9f75012d48bfe8f808ae49c73a68e3725ba",
+      "ledger": 11,
+      "publishedAt": "2026-12-23T06:20:37.703Z",
+      "notes": "GAP-58: Orca 1.4.318+/320 跨机焦点识别、未知主机归属轻探（零远端 CLI）、诚实空态与智能分级版本兼容检查",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.46",
+      "assets": {
+        "win-x64": {
+          "build": "449b6062765986cbc247184f",
+          "fileName": "iworkbench-0.0.46-449b6062765986cbc247184f-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.46/iworkbench-0.0.46-449b6062765986cbc247184f-win-x64-Setup.exe",
+          "sha256": "f3c604f97e4b009a91c0e21adcead6024216acf33d41a2924a51dbe7642acb20",
+          "size": 207600216
+        }
+      }
     }
   ]
 }
