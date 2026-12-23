@@ -934,6 +934,24 @@
           "size": 212821058
         }
       }
+    },
+    {
+      "version": "0.0.47",
+      "tag": "iworkbench-v0.0.47",
+      "commit": "44b92e654049191171c7a28f5b6c3c9d750e9f07",
+      "ledger": 11,
+      "publishedAt": "2026-12-23T08:10:55.570Z",
+      "notes": "云盘文件支持按项目设置目录、独立授权和盘点。桌面安装版新增 vault-cloud-files 入口，兼容旧 Echo 配置。重试时保留已有笔记、附件与视频卡片，遇到内容冲突会保留两份并提示。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.47",
+      "assets": {
+        "win-x64": {
+          "build": "5db4500f1e063abbbe7ffcf7",
+          "fileName": "iworkbench-0.0.47-5db4500f1e063abbbe7ffcf7-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.47/iworkbench-0.0.47-5db4500f1e063abbbe7ffcf7-win-x64-Setup.exe",
+          "sha256": "7db7dc01904c1002a1662fdff9624ee467d11b5656123c6ab29fcde140a9b4e5",
+          "size": 207609944
+        }
+      }
     }
   ]
 }
