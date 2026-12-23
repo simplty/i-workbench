@@ -884,6 +884,24 @@
           "size": 208722383
         }
       }
+    },
+    {
+      "version": "0.0.45",
+      "tag": "iworkbench-v0.0.45",
+      "commit": "70c151b95f46656ef379723b3dcb9746413aa1d3",
+      "ledger": 11,
+      "publishedAt": "2026-12-23T03:42:09.264Z",
+      "notes": "feat: work-planner MCP profile (25 tools), vault folder_path & canShareFolder fix, list_inbox / prepare_task_folder, and web project/inbox folder badges (GAP-57)",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.45",
+      "assets": {
+        "win-x64": {
+          "build": "967e55a19db04058d4d5d2d0",
+          "fileName": "iworkbench-0.0.45-967e55a19db04058d4d5d2d0-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.45/iworkbench-0.0.45-967e55a19db04058d4d5d2d0-win-x64-Setup.exe",
+          "sha256": "aa53bcf8fb4614ed894c2e67e1380927c980147c65e90d7fd4c5ff3191e7fb09",
+          "size": 207591000
+        }
+      }
     }
   ]
 }
