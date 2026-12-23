@@ -56,6 +56,22 @@
           <p id="notion-notice-detail"></p>
         </details>
       </aside>
+      <aside id="compat-notice-bar" class="compat-notice-bar" role="status" aria-live="polite" hidden>
+        <div class="row compat-notice-head">
+          <span class="compat-notice-title">
+            <span class="compat-notice-dot" aria-hidden="true"></span>
+            <span id="compat-notice-title"></span>
+          </span>
+          <div class="compat-notice-actions">
+            <button type="button" id="compat-notice-action">打开助手 ↗</button>
+            <button type="button" id="compat-notice-dismiss" class="compat-notice-dismiss" aria-label="忽略此提示" title="忽略此提示">×</button>
+          </div>
+        </div>
+        <details id="compat-notice-details" class="compat-notice-details">
+          <summary id="compat-notice-summary">查看版本说明</summary>
+          <p id="compat-notice-detail"></p>
+        </details>
+      </aside>
       <nav aria-label="会话章节" id="sections" class="strip h-scroll-fade" hidden></nav>
     </header>
     <main>
@@ -63,6 +79,7 @@
       <aside id="unadded-card" class="state-card" hidden aria-live="polite">
         <strong id="unadded-title"></strong>
         <p id="unadded-desc"></p>
+        <p id="unadded-hint" class="state-hint" hidden></p>
         <div class="row state-actions">
           <button type="button" id="unadded-action" class="submit"></button>
           <button type="button" id="unadded-secondary" class="state-secondary" hidden></button>
