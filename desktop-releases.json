@@ -959,6 +959,24 @@
           "size": 212854864
         }
       }
+    },
+    {
+      "version": "0.0.48",
+      "tag": "iworkbench-v0.0.48",
+      "commit": "2265bc748c5dcaf30b9f634af1c002909fe38c09",
+      "ledger": 12,
+      "publishedAt": "2026-12-23T11:26:38.741Z",
+      "notes": "GAP-59 波次 1：核心账本 v11->v12 单次无损重建 core_sessions（多行下一步与 U+241E 本地图片附件、删除 blocked_ask/latest_reply_excerpt/plan_a/plan_b）、session-assets 本地与跨机图片接口、移除 .orca/bots/ 自动排除、6 面全栈清理（兼容旧插件 0.0.2）及桌面助手剪贴板 PNG 兜底。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.48",
+      "assets": {
+        "win-x64": {
+          "build": "2f2e919cbe3ee739dd42284e",
+          "fileName": "iworkbench-0.0.48-2f2e919cbe3ee739dd42284e-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.48/iworkbench-0.0.48-2f2e919cbe3ee739dd42284e-win-x64-Setup.exe",
+          "sha256": "7420baf5a363974b75d8878eec90853f1c0321bf75786fae48431c5b3c0caa82",
+          "size": 207624792
+        }
+      }
     }
   ]
 }
