@@ -3,7 +3,7 @@
   "id": "iworkbench",
   "name": "iworkbench Orca 插件",
   "description": "记录会话目的、检查和交代，标记稍后继续，按本人选择在原机续接。",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "engines": { "orca": ">=1.4.310" },
   "execution": "trusted-worker",
   "main": "worker.mjs",
