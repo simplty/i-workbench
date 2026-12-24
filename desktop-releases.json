@@ -1009,6 +1009,24 @@
           "size": 211688237
         }
       }
+    },
+    {
+      "version": "0.0.50",
+      "tag": "iworkbench-v0.0.50",
+      "commit": "117524f8a97c55cc353014b847655d10ec1fb350",
+      "ledger": 13,
+      "publishedAt": "2026-12-24T13:31:49.151Z",
+      "notes": "任务分类新增「需求」和「Bug」，可与普通任务一样设置权重、参与聚焦和关联 Orca 会话。Web、Notion 同步和 MCP 支持全部六类。升级会保留原任务及分类，并在本机保存账本升级前的恢复点。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.50",
+      "assets": {
+        "win-x64": {
+          "build": "2790b0717a420622620d9e88",
+          "fileName": "iworkbench-0.0.50-2790b0717a420622620d9e88-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.50/iworkbench-0.0.50-2790b0717a420622620d9e88-win-x64-Setup.exe",
+          "sha256": "ede97d2a4b693b97f9753f98d5857745fee4afb70c9e658c390ca1475d3d726f",
+          "size": 207626840
+        }
+      }
     }
   ]
 }
