@@ -1,180 +1,55 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="light dark">
-    <title>iworkbench Orca 插件</title>
-    <link rel="stylesheet" href="./styles.css">
-    <script defer src="./main.js"></script>
-  </head>
-  <body>
-    <header>
-      <div id="sessions" class="strip h-scroll-fade" role="group" aria-label="本工作区会话" hidden></div>
-      <div class="row" id="headline">
-        <h1>iworkbench Orca 插件</h1>
-        <span class="pill" id="running" hidden></span>
-        <button type="button" id="refresh" aria-label="刷新会话" title="刷新会话">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
-            <path d="M21 3v6h-6"></path>
-          </svg>
-        </button>
-        <button type="button" id="more" aria-label="更多操作" popovertarget="pending" hidden>···</button>
-        <div id="pending" popover="auto">
-          <div></div>
-          <button type="button" popovertarget="pending" popovertargetaction="hide">重新检查</button>
-        </div>
-      </div>
-      <div id="head-feedback" class="head-feedback" role="status" aria-live="polite" hidden></div>
-      <section id="title-rename-panel" class="title-rename-panel" aria-label="修改会话名称" hidden></section>
-      <div class="row notice" id="connection" hidden>
-        <span role="status"></span>
-        <button type="button">重新检查</button>
-      </div>
-      <aside id="reconnect-bar" class="reconnect-bar" role="status" aria-live="polite" hidden>
-        <div class="row reconnect-head">
-          <span class="reconnect-dot" aria-hidden="true"></span>
-          <span id="reconnect-text" class="reconnect-text"></span>
-          <button type="button" id="reconnect-now">立即重连</button>
-        </div>
-        <details id="reconnect-details" class="reconnect-details">
-          <summary>查看连接与草稿保护说明</summary>
-          <p id="reconnect-detail-text"></p>
-        </details>
-      </aside>
-      <aside id="notion-notice-bar" class="notion-notice-bar" role="status" aria-live="polite" hidden>
-        <div class="row notion-notice-head">
-          <span class="notion-notice-title">
-            <span class="notion-notice-dot" aria-hidden="true"></span>
-            <span id="notion-notice-title"></span>
-          </span>
-          <button type="button" id="notion-notice-action"></button>
-        </div>
-        <details id="notion-notice-details" class="notion-notice-details">
-          <summary id="notion-notice-summary"></summary>
-          <p id="notion-notice-detail"></p>
-        </details>
-      </aside>
-      <aside id="compat-notice-bar" class="compat-notice-bar" role="status" aria-live="polite" hidden>
-        <div class="row compat-notice-head">
-          <span class="compat-notice-title">
-            <span class="compat-notice-dot" aria-hidden="true"></span>
-            <span id="compat-notice-title"></span>
-          </span>
-          <div class="compat-notice-actions">
-            <button type="button" id="compat-notice-action">打开助手 ↗</button>
-            <button type="button" id="compat-notice-dismiss" class="compat-notice-dismiss" aria-label="忽略此提示" title="忽略此提示">×</button>
-          </div>
-        </div>
-        <details id="compat-notice-details" class="compat-notice-details">
-          <summary id="compat-notice-summary">查看版本说明</summary>
-          <p id="compat-notice-detail"></p>
-        </details>
-      </aside>
-      <nav aria-label="会话章节" id="sections" class="strip h-scroll-fade" hidden></nav>
-    </header>
-    <main>
-      <p role="status" id="empty">正在读取当前工作区…</p>
-      <aside id="unadded-card" class="state-card" hidden aria-live="polite">
-        <strong id="unadded-title"></strong>
-        <p id="unadded-desc"></p>
-        <p id="unadded-hint" class="state-hint" hidden></p>
-        <div class="row state-actions">
-          <button type="button" id="unadded-action" class="submit"></button>
-          <button type="button" id="unadded-secondary" class="state-secondary" hidden></button>
-        </div>
-      </aside>
-      <div id="cards" hidden>
-        <aside id="ask" hidden><strong>需要你拍板</strong><p class="text"></p></aside>
-        <section id="purpose" class="focus-card" data-section="目的"></section>
-        <section id="owner" class="sec-card owner-card" data-section="归属" data-collapsed="true">
-          <div class="owner-head-bar">
-            <button type="button" class="sec-toggle owner-head-toggle" id="owner-toggle" aria-expanded="false" aria-controls="owner-body">
-              <span class="sec-k">归属</span>
-              <span class="sec-summary" id="owner-summary">未归属</span>
-            </button>
-            <span class="fold-help-slot" id="owner-help"></span>
-            <div class="owner-bookmark-mount" id="owner-bookmark-tools"></div>
-            <button type="button" class="sec-chev-btn" aria-label="展开归属设置" aria-expanded="false" aria-controls="owner-body">▸</button>
-          </div>
-          <div id="owner-later-strip" class="owner-later-mount" hidden></div>
-          <div id="owner-body" class="sec-card-body" hidden>
-            <aside id="discussion" hidden></aside>
-            <div class="owner-fields"></div>
-          </div>
-        </section>
-        <section id="next-step" class="focus-card fold-card" data-section="下一步" data-collapsed="false" aria-label="下一步">
-          <div class="fold-card-head">
-            <h2 class="fold-heading">
-              <button type="button" class="fold-toggle" aria-expanded="true" aria-controls="next-step-body">下一步</button>
-            </h2>
-            <span class="fold-help-slot" id="next-step-help"></span>
-            <span class="fold-summary" id="next-step-summary" hidden>未记录</span>
-            <button type="button" class="sec-chev-btn fold-chevron" aria-label="收起下一步" aria-expanded="true" aria-controls="next-step-body">▾</button>
-          </div>
-          <div id="next-step-body" class="fold-card-body"></div>
-        </section>
-        <section id="checks" class="focus-card fold-card" data-section="检查" data-collapsed="false">
-          <div class="fold-card-head">
-            <h2 class="fold-heading">
-              <button type="button" class="fold-toggle" aria-expanded="true" aria-controls="checks-body">跑完要检查</button>
-            </h2>
-            <span class="fold-help-slot" id="checks-help"></span>
-            <span class="fold-summary" id="checks-summary" hidden>暂无检查项</span>
-            <div class="fold-actions" id="checks-actions"></div>
-            <button type="button" class="sec-chev-btn fold-chevron" aria-label="收起检查项" aria-expanded="true" aria-controls="checks-body">▾</button>
-          </div>
-          <div id="checks-body" class="fold-card-body"></div>
-        </section>
-        <section id="plans" class="focus-card fold-card" data-section="A/B 预案" data-collapsed="false">
-          <div class="fold-card-head">
-            <h2 class="fold-heading">
-              <button type="button" class="fold-toggle" aria-expanded="true" aria-controls="plans-body">A / B 预案</button>
-            </h2>
-            <span class="fold-help-slot" id="plans-help"></span>
-            <span class="fold-summary" id="plans-summary" hidden>未填写</span>
-            <button type="button" class="sec-chev-btn fold-chevron" aria-label="收起 A / B 预案" aria-expanded="true" aria-controls="plans-body">▾</button>
-          </div>
-          <div id="plans-body" class="fold-card-body">
-            <div id="planA"></div>
-            <div id="planB"></div>
-          </div>
-        </section>
-        <div class="sec-divider-label">关系与背景</div>
-        <details id="links" data-section="上下游">
-          <summary>上下游 <span></span></summary>
-          <div></div>
-        </details>
-        <details id="status" data-section="状态">
-          <summary>最新状态 <span></span></summary>
-          <div></div>
-        </details>
-        <section id="notes" class="focus-card handover-stream-card" data-section="随手交代">
-          <div class="handover-stream-head">
-            <h2>随手交代</h2>
-            <span class="fold-help-slot" id="notes-help"></span>
-            <span id="notes-count" class="handover-count"></span>
-          </div>
-          <div id="notes-composer" class="notes-composer-mount"></div>
-          <details id="notes-history" class="notes-history" hidden>
-            <summary>交代记录 <span></span></summary>
-            <div id="notes-list"></div>
-          </details>
-        </section>
-        <section id="dispatcher" class="focus-card dispatcher-card" data-section="主调度"></section>
-      </div>
-    </main>
-    <template id="composer">
-      <form aria-label="提交随手交代">
-        <div class="composer-box">
-          <textarea id="note" aria-label="随手交代" rows="2" maxlength="4096" placeholder="记下要查的事，或等哪个会话…"></textarea>
-          <div class="row composer-actions">
-            <output for="note"></output>
-            <button type="submit" class="submit" aria-label="发送随手交代" title="发送随手交代">↑</button>
-          </div>
-        </div>
-      </form>
-    </template>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>iworkbench Orca 插件</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./main.js"></script>
+</head>
+<body>
+  <div class="sr-only"><h1>iworkbench Orca 插件</h1></div>
+
+  <header id="top-bar" class="top-bar" aria-label="工作台顶栏">
+    <div class="top-left">
+      <div id="session-strip" class="session-strip" role="group" aria-label="本工作区会话" hidden></div>
+      <button id="follow-btn" class="follow-btn" type="button" hidden title="恢复跟随当前活跃会话">跟随</button>
+      <span id="workspace-pill" class="workspace-pill" hidden></span>
+    </div>
+    <nav class="top-nav" aria-label="全局视图">
+      <button id="nav-needs-me" class="nav-pill" type="button" data-view="needsMe" aria-pressed="false">
+        <span>等我</span>
+        <span id="needs-me-badge" class="nav-badge" hidden>0</span>
+      </button>
+      <button id="nav-today" class="nav-pill" type="button" data-view="today" aria-pressed="false">今天</button>
+      <button id="nav-more-btn" class="nav-icon-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="nav-more-pop" title="更多视图" aria-label="更多全局视图">⊞</button>
+      <button id="refresh-btn" class="nav-icon-btn" type="button" title="刷新同步" aria-label="刷新同步">↻</button>
+    </nav>
+  </header>
+
+  <div id="banner-stack" class="banner-stack" aria-live="polite"></div>
+
+  <main id="view-main" class="view-main">
+    <div id="current-view" class="current-view"></div>
+    <div id="global-view" class="global-view" hidden></div>
+  </main>
+
+  <footer id="composer-dock" class="composer-dock" hidden></footer>
+
+  <!-- Top-layer native popovers -->
+  <div id="nav-more-pop" popover="auto" class="a3-pop nav-more-pop" role="menu" aria-label="全局视图菜单">
+    <button type="button" class="pop-item" role="menuitem" data-global-view="sessions"><span class="pop-ico" aria-hidden="true">💬</span><span>所有会话</span></button>
+    <button type="button" class="pop-item" role="menuitem" data-global-view="inbox"><span class="pop-ico" aria-hidden="true">📥</span><span>收件箱</span></button>
+    <button type="button" class="pop-item" role="menuitem" data-global-view="tasks"><span class="pop-ico" aria-hidden="true">📋</span><span>任务</span></button>
+    <button type="button" class="pop-item" role="menuitem" data-global-view="asyncTasks"><span class="pop-ico" aria-hidden="true">⚙️</span><span>后台任务</span></button>
+  </div>
+
+  <div id="shared-pop" popover="auto" class="a3-pop shared-pop"></div>
+  <div id="img-hover-preview" popover="manual" class="img-hover-pop" aria-hidden="true"></div>
+  <div id="toast-host" class="toast-host" role="status" aria-live="polite"></div>
+
+  <!-- Native modal dialog for the 4 detail modals (Task / Inbox / Automation / Session preview) -->
+  <dialog id="detail-modal" class="a3-modal" closedby="any" aria-labelledby="detail-modal-title"></dialog>
+</body>
 </html>
