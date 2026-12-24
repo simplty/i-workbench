@@ -82,6 +82,33 @@
         "resume-terminal",
         "private-transfer"
       ]
+    },
+    {
+      "version": "0.1.1",
+      "tag": "iworkbench-plugin-v0.1.1",
+      "minOrca": "1.4.310",
+      "commit": "6dacad87458245342302ddd3b8eacda2ac594a01",
+      "contentHash": "4ee1f3a6c643973288a5ea10e60ea84017c6f4ff1fe1ad76e581203bce61ed10",
+      "protocol": 2,
+      "permissions": [
+        "agent:launch",
+        "agent:read",
+        "storage:own",
+        "workspace:read",
+        "workspace:write"
+      ],
+      "capabilities": [
+        "presence",
+        "note",
+        "one-shot",
+        "model-choice",
+        "next-step",
+        "round-wait",
+        "draft-check",
+        "session-bookmark",
+        "resume-terminal",
+        "private-transfer"
+      ]
     }
   ]
 }
