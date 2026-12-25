@@ -1059,6 +1059,24 @@
           "size": 212073585
         }
       }
+    },
+    {
+      "version": "0.0.52",
+      "tag": "iworkbench-v0.0.52",
+      "commit": "b23579f5b2eddffad1cc6c3c2532b62996597705",
+      "ledger": 13,
+      "publishedAt": "2026-12-25T22:38:33.098Z",
+      "notes": "采集图文和音视频时，工作台会核对文章的题名、作者、正文顺序和每件原文件。相同结构可以复用已核实的规则。遇到正文截断、跨帖混淆或原件缺失时，保留已取得的材料，避免重复采集。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.52",
+      "assets": {
+        "win-x64": {
+          "build": "9a80b3571559e02570076af6",
+          "fileName": "iworkbench-0.0.52-9a80b3571559e02570076af6-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.52/iworkbench-0.0.52-9a80b3571559e02570076af6-win-x64-Setup.exe",
+          "sha256": "3a4cbcb21037bafd016f9c8c6c9d4ee686d33ba5713d19eda6251314989174cf",
+          "size": 207739480
+        }
+      }
     }
   ]
 }
