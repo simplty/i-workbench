@@ -1034,6 +1034,24 @@
           "size": 207220880
         }
       }
+    },
+    {
+      "version": "0.0.51",
+      "tag": "iworkbench-v0.0.51",
+      "commit": "9812451c50f584968f8ef9780d5151f057ddcd70",
+      "ledger": 13,
+      "publishedAt": "2026-12-25T19:06:51.247Z",
+      "notes": "异步任务在中断后可按原任务号继续查询。优化附件与转写交付核验，遇到受理或计费不明时保留进度，避免重复提交。修复撤销授权后仍可能显示旧进度的问题。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.51",
+      "assets": {
+        "win-x64": {
+          "build": "4f11b34f35dee40cf02bc710",
+          "fileName": "iworkbench-0.0.51-4f11b34f35dee40cf02bc710-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.51/iworkbench-0.0.51-4f11b34f35dee40cf02bc710-win-x64-Setup.exe",
+          "sha256": "6e62354cb7b2fd671add20301e7262efff585cac77eab724e81782f1f6b55f2e",
+          "size": 207730776
+        }
+      }
     }
   ]
 }
