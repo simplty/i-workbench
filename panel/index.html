@@ -15,16 +15,17 @@
     <div class="top-left">
       <div id="session-strip" class="session-strip" role="group" aria-label="本工作区会话" hidden></div>
       <button id="follow-btn" class="follow-btn" type="button" hidden title="恢复跟随当前活跃会话">跟随</button>
+      <button id="back-current-btn" class="a-back" type="button" hidden aria-label="← 返回当前会话">← 返回</button>
       <span id="workspace-pill" class="workspace-pill" hidden></span>
     </div>
     <nav class="top-nav" aria-label="全局视图">
-      <button id="nav-needs-me" class="nav-pill" type="button" data-view="needsMe" aria-pressed="false">
-        <span>等我</span>
-        <span id="needs-me-badge" class="nav-badge" hidden>0</span>
-      </button>
-      <button id="nav-today" class="nav-pill" type="button" data-view="today" aria-pressed="false">今天</button>
-      <button id="nav-more-btn" class="nav-icon-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="nav-more-pop" title="更多视图" aria-label="更多全局视图">⊞</button>
-      <button id="refresh-btn" class="nav-icon-btn" type="button" title="刷新同步" aria-label="刷新同步">↻</button>
+      <div class="tr-text-switch" role="group" aria-label="视图切换">
+        <button id="nav-today" class="nav-pill" type="button" data-view="today" aria-pressed="false">今天</button>
+        <button id="nav-more-btn" class="nav-icon-btn tr-more-ico" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="nav-more-pop" title="更多页面（所有会话 / 收件箱 / 任务 / 后台任务）" aria-label="更多全局视图">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <i id="nav-more-dot" class="tr-more-dot" hidden aria-hidden="true"></i>
+        </button>
+      </div>
     </nav>
   </header>
 
@@ -38,18 +39,21 @@
   <footer id="composer-dock" class="composer-dock" hidden></footer>
 
   <!-- Top-layer native popovers -->
-  <div id="nav-more-pop" popover="auto" class="a3-pop nav-more-pop" role="menu" aria-label="全局视图菜单">
-    <button type="button" class="pop-item" role="menuitem" data-global-view="sessions"><span class="pop-ico" aria-hidden="true">💬</span><span>所有会话</span></button>
-    <button type="button" class="pop-item" role="menuitem" data-global-view="inbox"><span class="pop-ico" aria-hidden="true">📥</span><span>收件箱</span></button>
-    <button type="button" class="pop-item" role="menuitem" data-global-view="tasks"><span class="pop-ico" aria-hidden="true">📋</span><span>任务</span></button>
-    <button type="button" class="pop-item" role="menuitem" data-global-view="asyncTasks"><span class="pop-ico" aria-hidden="true">⚙️</span><span>后台任务</span></button>
+  <div id="nav-more-pop" popover="auto" class="a3-pop nav-more-pop" role="menu" aria-label="更多工作台页面">
+    <div class="pop-sec-title">更多页面</div>
+    <button type="button" class="pop-item" role="menuitem" data-global-view="sessions"><span class="pop-ico" aria-hidden="true">💬</span><span class="pop-item-stack"><strong>所有会话</strong><small>按接力链、项目任务或 Orca 查看</small></span></button>
+    <button type="button" class="pop-item" role="menuitem" data-global-view="inbox"><span class="pop-ico" aria-hidden="true">📥</span><span class="pop-item-stack"><strong>收件箱</strong><small>按项目、状态、用途与标签查览</small></span></button>
+    <button type="button" class="pop-item" role="menuitem" data-global-view="tasks"><span class="pop-ico" aria-hidden="true">📋</span><span class="pop-item-stack"><strong>任务</strong><small>多层级任务树、时间筛选与排序</small></span></button>
+    <button type="button" class="pop-item" role="menuitem" data-global-view="asyncTasks"><span class="pop-ico" aria-hidden="true">⚙️</span><span class="pop-item-stack"><strong>后台任务</strong><small>采集、下载、转写与外部插件队列</small></span></button>
+    <div class="pop-sep"></div>
+    <button id="refresh-btn" type="button" class="pop-item" role="menuitem" title="刷新同步" aria-label="刷新同步"><span class="pop-ico" aria-hidden="true">↻</span><span>刷新同步</span></button>
   </div>
 
   <div id="shared-pop" popover="auto" class="a3-pop shared-pop"></div>
   <div id="img-hover-preview" popover="manual" class="img-hover-pop" aria-hidden="true"></div>
   <div id="toast-host" class="toast-host" role="status" aria-live="polite"></div>
 
-  <!-- Native modal dialog for the 4 detail modals (Task / Inbox / Automation / Session preview) -->
+  <!-- Native modal dialog for the 5 detail/create modals (Create Task / Task / Inbox / Automation / Async Job / Session preview) -->
   <dialog id="detail-modal" class="a3-modal" closedby="any" aria-labelledby="detail-modal-title"></dialog>
 </body>
 </html>
