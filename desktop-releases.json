@@ -1084,6 +1084,24 @@
           "size": 209898682
         }
       }
+    },
+    {
+      "version": "0.0.53",
+      "tag": "iworkbench-v0.0.53",
+      "commit": "381a756bc8b1f63a8e16a14bffe2c407694bfc69",
+      "ledger": 13,
+      "publishedAt": "2026-12-26T04:45:01.587Z",
+      "notes": "收件箱可以在保存原话时，一并登记你明确要求且已获授权的采集、下载或转写。只保存、已受理和已交付分别回执。重复消息可按原请求号查询，遇到回执不明时先核对已有结果，降低重复处理和重复写入 Notion 的风险。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.53",
+      "assets": {
+        "win-x64": {
+          "build": "4cf356356f627b9826904d96",
+          "fileName": "iworkbench-0.0.53-4cf356356f627b9826904d96-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.53/iworkbench-0.0.53-4cf356356f627b9826904d96-win-x64-Setup.exe",
+          "sha256": "772f64af02f27038080c9e5c04d259495e750e19409177f0091ad38538bbc632",
+          "size": 207750744
+        }
+      }
     }
   ]
 }
