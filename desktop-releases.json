@@ -1109,6 +1109,24 @@
           "size": 213782628
         }
       }
+    },
+    {
+      "version": "0.0.54",
+      "tag": "iworkbench-v0.0.54",
+      "commit": "b916a46950cf854a60897d48ec9951f5644366e4",
+      "ledger": 14,
+      "publishedAt": "2026-12-26T22:54:17.261Z",
+      "notes": "GAP-64: 异步处理流程权威登记与独立引擎整合、无任务稍后继续（核心账本 v14）与桌面端 0.0.54",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.54",
+      "assets": {
+        "win-x64": {
+          "build": "716aacb19d24cc9271e54b2e",
+          "fileName": "iworkbench-0.0.54-716aacb19d24cc9271e54b2e-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.54/iworkbench-0.0.54-716aacb19d24cc9271e54b2e-win-x64-Setup.exe",
+          "sha256": "b1b4aaebb1106ec925d0da3827dc9509755765d8a1ea8474d70d008b3c9b39ba",
+          "size": 207766104
+        }
+      }
     }
   ]
 }
