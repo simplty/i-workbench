@@ -1234,6 +1234,24 @@
           "size": 214027021
         }
       }
+    },
+    {
+      "version": "0.0.59",
+      "tag": "iworkbench-v0.0.59",
+      "commit": "f6b5644095233b93c30aa889a5e7d8ec9946d417",
+      "ledger": 16,
+      "publishedAt": "2026-12-27T19:21:18.547Z",
+      "notes": "GAP-67: Orca 插件写入与保存反馈收口、真实重连暂存明细、标题下方按会话隔离失败条及 Orca 会话标题前缀同步自愈",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.59",
+      "assets": {
+        "win-x64": {
+          "build": "b7ea0526768c628a1ff88cf2",
+          "fileName": "iworkbench-0.0.59-b7ea0526768c628a1ff88cf2-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.59/iworkbench-0.0.59-b7ea0526768c628a1ff88cf2-win-x64-Setup.exe",
+          "sha256": "75de7b96cef7e9aa2b179fd5012179bd7fa8a8b71a958a8a6494b96a16947b2f",
+          "size": 207876184
+        }
+      }
     }
   ]
 }
