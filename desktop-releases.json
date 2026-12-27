@@ -1184,6 +1184,24 @@
           "size": 212636730
         }
       }
+    },
+    {
+      "version": "0.0.57",
+      "tag": "iworkbench-v0.0.57",
+      "commit": "0d12054fb21b98753e1fc06d543939ce52372f78",
+      "ledger": 16,
+      "publishedAt": "2026-12-27T13:54:23.203Z",
+      "notes": "GAP-68: 重复任务、到期提前提醒与独立飞书 Webhook 通道（核心账本 v16）",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.57",
+      "assets": {
+        "win-x64": {
+          "build": "a1161ab0e1d5f9bda3740ebd",
+          "fileName": "iworkbench-0.0.57-a1161ab0e1d5f9bda3740ebd-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.57/iworkbench-0.0.57-a1161ab0e1d5f9bda3740ebd-win-x64-Setup.exe",
+          "sha256": "12d2a0626ffca53f793bb055402333b1d5bd40065277f7ffec57c7d77efa7226",
+          "size": 207867992
+        }
+      }
     }
   ]
 }
