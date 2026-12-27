@@ -1134,6 +1134,24 @@
           "size": 211945388
         }
       }
+    },
+    {
+      "version": "0.0.55",
+      "tag": "iworkbench-v0.0.55",
+      "commit": "1ad3f0e53927490aca9d62d1212605c3cdbed45c",
+      "ledger": 15,
+      "publishedAt": "2026-12-27T09:50:49.720Z",
+      "notes": "在工作台保存任务、进展和收件后即可继续工作。Notion 在后台同步，遇到中断会核实已写入的内容。收件用途在两端改成不同选择时会保留冲突，供你核对。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.55",
+      "assets": {
+        "win-x64": {
+          "build": "078ce9482cfb81c6341d8dad",
+          "fileName": "iworkbench-0.0.55-078ce9482cfb81c6341d8dad-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.55/iworkbench-0.0.55-078ce9482cfb81c6341d8dad-win-x64-Setup.exe",
+          "sha256": "47c17de60ae4a43f8efc76a2fa0a2312abd6e9d17d18aeaa552099180a12d5ee",
+          "size": 207821912
+        }
+      }
     }
   ]
 }
