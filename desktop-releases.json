@@ -1159,6 +1159,24 @@
           "size": 213124529
         }
       }
+    },
+    {
+      "version": "0.0.56",
+      "tag": "iworkbench-v0.0.56",
+      "commit": "4a69fa85c9b98b4ef2d3256e11858ee7011faa15",
+      "ledger": 15,
+      "publishedAt": "2026-12-27T10:45:11.818Z",
+      "notes": "设置中的默认 Agent 主备顺位现在也用于 Orca 侧栏的提炼、起名、匹配和随手交代。可随时切回跟随默认。修复了 Windows 中文回执和已完成的请求被误报超时的问题。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.56",
+      "assets": {
+        "win-x64": {
+          "build": "d5024657f315f591d69c99c8",
+          "fileName": "iworkbench-0.0.56-d5024657f315f591d69c99c8-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.56/iworkbench-0.0.56-d5024657f315f591d69c99c8-win-x64-Setup.exe",
+          "sha256": "7d4f414ff9a31f7930faac958e08787422de071ca79be7e35e116abd90994aa4",
+          "size": 207822936
+        }
+      }
     }
   ]
 }
