@@ -1209,6 +1209,24 @@
           "size": 212916978
         }
       }
+    },
+    {
+      "version": "0.0.58",
+      "tag": "iworkbench-v0.0.58",
+      "commit": "b4aabe774cdd3fd5033d5457c14908b9ca73bfab",
+      "ledger": 16,
+      "publishedAt": "2026-12-27T17:53:09.394Z",
+      "notes": "GAP-66 工作台显示时区后台统一与双端联动（Web #s-look、飞书硬日程提醒、MCP 默认周期时区与 Orca 插件全量统一；含 PR #169 插件存储生命周期加固），零改表维持账本 v16",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.58",
+      "assets": {
+        "win-x64": {
+          "build": "0788c738496f888b84f8ac3e",
+          "fileName": "iworkbench-0.0.58-0788c738496f888b84f8ac3e-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.58/iworkbench-0.0.58-0788c738496f888b84f8ac3e-win-x64-Setup.exe",
+          "sha256": "492de649ac5d67c4f7c7826aaba0a15050615a089e0dd643bd8d08129735c49b",
+          "size": 207871064
+        }
+      }
     }
   ]
 }
