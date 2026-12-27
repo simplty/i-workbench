@@ -1259,6 +1259,24 @@
           "size": 214446346
         }
       }
+    },
+    {
+      "version": "0.0.60",
+      "tag": "iworkbench-v0.0.60",
+      "commit": "461c22ddd84309d04d998678d17a752cbf7c4246",
+      "ledger": 16,
+      "publishedAt": "2026-12-27T21:08:27.629Z",
+      "notes": "优化工作区切换全链路延迟（含桌面代理与服务端 1-RTT includeState 协同、双端向后兼容与安全边界回归测试）",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.60",
+      "assets": {
+        "win-x64": {
+          "build": "58f6a03a85c7c4b6c1cec99b",
+          "fileName": "iworkbench-0.0.60-58f6a03a85c7c4b6c1cec99b-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.60/iworkbench-0.0.60-58f6a03a85c7c4b6c1cec99b-win-x64-Setup.exe",
+          "sha256": "ed5f86f536849b2ef78230367af88ea4a0b3b5bbcfef39fb8e80ec06f7828b35",
+          "size": 207877208
+        }
+      }
     }
   ]
 }
