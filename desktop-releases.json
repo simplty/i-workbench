@@ -1359,6 +1359,24 @@
           "size": 212732004
         }
       }
+    },
+    {
+      "version": "0.0.66",
+      "tag": "iworkbench-v0.0.66",
+      "commit": "c293c782ef64379382d352470e3015b3cffe794c",
+      "ledger": 16,
+      "publishedAt": "2026-12-28T15:57:13.362Z",
+      "notes": "任务与项目文件树支持只读预览和图片查看，任务说明支持 Notion 图片同步及已配对工作台间的文档读写。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.66",
+      "assets": {
+        "win-x64": {
+          "build": "22760792fe6fb3f16122129f",
+          "fileName": "iworkbench-0.0.66-22760792fe6fb3f16122129f-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.66/iworkbench-0.0.66-22760792fe6fb3f16122129f-win-x64-Setup.exe",
+          "sha256": "1a9f5cc67e6956522b41d774ef97ab064a3f1e578426dbad667ba4fdf2b06110",
+          "size": 216420440
+        }
+      }
     }
   ]
 }
