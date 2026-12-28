@@ -1284,6 +1284,24 @@
           "size": 214327654
         }
       }
+    },
+    {
+      "version": "0.0.63",
+      "tag": "iworkbench-v0.0.63",
+      "commit": "d90922d55c0ab56fe2f5c80ff06ab5f3129201ea",
+      "ledger": 16,
+      "publishedAt": "2026-12-28T07:04:28.442Z",
+      "notes": "收件保留已有内容和 Notion 双向同步。需要旧采集流程的内容显示“采集未完成”，请在 Notion 查看原件。移除后台任务、外部 MCP 连接与旧采集入口，保留快记、手动消化、宿主配置和云文件工具。核心账本保持 v16。更新后请刷新网页。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.63",
+      "assets": {
+        "win-x64": {
+          "build": "98be4909d23d50b421d4eb32",
+          "fileName": "iworkbench-0.0.63-98be4909d23d50b421d4eb32-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.63/iworkbench-0.0.63-98be4909d23d50b421d4eb32-win-x64-Setup.exe",
+          "sha256": "0592c8b9aedac107498cb881be914a727f415301301ba390460f94cf4b9200e6",
+          "size": 207593560
+        }
+      }
     }
   ]
 }
