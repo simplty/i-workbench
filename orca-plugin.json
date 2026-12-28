@@ -3,7 +3,7 @@
   "id": "iworkbench",
   "name": "iworkbench Orca 插件",
   "description": "记录会话目的、检查和交代，标记稍后继续，按本人选择在原机续接。",
-  "version": "0.3.10",
+  "version": "0.3.11",
   "engines": { "orca": ">=1.4.310" },
   "execution": "trusted-worker",
   "main": "worker.mjs",
@@ -13,9 +13,11 @@
       { "id": "companion", "title": "工作台", "icon": "layers", "entry": "panel/index.html", "whenHidden": "keep" }
     ],
     "commands": [
-      { "id": "toggle-sidebar", "title": "工作台：展开/收起右侧栏", "action": "sidebar.right.toggle" }
+      { "id": "toggle-sidebar", "title": "工作台：展开/收起右侧栏", "action": "sidebar.right.toggle" },
+      { "id": "watch-focus", "title": "工作台：切回盯梢会话" }
     ],
     "statusBarItems": [
+      { "id": "workbench-watch", "icon": "activity", "alignment": "right", "command": "watch-focus" },
       { "id": "workbench-toggle", "icon": "layers", "text": "工作台", "alignment": "right",
         "tooltip": "展开或收起右侧工作台面板", "command": "toggle-sidebar" }
     ],
