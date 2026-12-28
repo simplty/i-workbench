@@ -1309,6 +1309,24 @@
           "size": 212479706
         }
       }
+    },
+    {
+      "version": "0.0.64",
+      "tag": "iworkbench-v0.0.64",
+      "commit": "6f504dc9274cd1d0d8c02bbe6ff79933cec03f68",
+      "ledger": 16,
+      "publishedAt": "2026-12-28T08:48:20.309Z",
+      "notes": "GAP-71: Orca 插件任务选择弹窗自适应宽度与五维筛选、外部任务卡日期/分类及公用日期弹层一键清除具体时间（桌面 0.0.64 / 插件 0.3.10）",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.64",
+      "assets": {
+        "win-x64": {
+          "build": "2de23701d0dfee0a01023a8f",
+          "fileName": "iworkbench-0.0.64-2de23701d0dfee0a01023a8f-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.64/iworkbench-0.0.64-2de23701d0dfee0a01023a8f-win-x64-Setup.exe",
+          "sha256": "9d326a41e8f4a03a9e21b8e0d02f85a4148d9c7cd3b1bc46e5013cadb05b878a",
+          "size": 207594072
+        }
+      }
     }
   ]
 }
