@@ -1484,6 +1484,24 @@
           "size": 224473202
         }
       }
+    },
+    {
+      "version": "0.0.71",
+      "tag": "iworkbench-v0.0.71",
+      "commit": "a91675e0b32fbc7da7726eb81701ead6ed303d3a",
+      "ledger": 18,
+      "publishedAt": "2026-12-29T22:06:25.472Z",
+      "notes": "GAP-45 项目与工作场所位置路由 MCP（账本 v18）及 GAP-72 会话盯梢状态同步修复",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.71",
+      "assets": {
+        "win-x64": {
+          "build": "2146e13d0c6266739a94da28",
+          "fileName": "iworkbench-0.0.71-2146e13d0c6266739a94da28-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.71/iworkbench-0.0.71-2146e13d0c6266739a94da28-win-x64-Setup.exe",
+          "sha256": "0b01cab28c6588718227087fafece16f9a57e78c49cf83869fcc6837c3e6a804",
+          "size": 216430680
+        }
+      }
     }
   ]
 }
