@@ -1434,6 +1434,24 @@
           "size": 227110983
         }
       }
+    },
+    {
+      "version": "0.0.69",
+      "tag": "iworkbench-v0.0.69",
+      "commit": "f36ae287473f2eb585e37b80672c06d46caf8ceb",
+      "ledger": 17,
+      "publishedAt": "2026-12-29T16:38:13.157Z",
+      "notes": "桌面端随附收件获取、音频转文档和视频转文档三项 Skill，改进抖音及小红书分享口令的标题识别，保留用户感想。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.69",
+      "assets": {
+        "win-x64": {
+          "build": "917e02e658b159b7435fc331",
+          "fileName": "iworkbench-0.0.69-917e02e658b159b7435fc331-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.69/iworkbench-0.0.69-917e02e658b159b7435fc331-win-x64-Setup.exe",
+          "sha256": "b6f488e5bc8ba8efd9f7b9ac0931e44236bed364e66c19a90bd0e485b6d5eddf",
+          "size": 216417880
+        }
+      }
     }
   ]
 }
