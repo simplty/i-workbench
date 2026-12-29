@@ -1384,6 +1384,24 @@
           "size": 224198285
         }
       }
+    },
+    {
+      "version": "0.0.67",
+      "tag": "iworkbench-v0.0.67",
+      "commit": "5a6d35be969b1d487a7cfcc8c3abcbc390063618",
+      "ledger": 17,
+      "publishedAt": "2026-12-29T12:26:57.556Z",
+      "notes": "收件箱支持筛选、详情编辑、文件预览和失败重试。历史链接升级后不会自动重新抓取。收件从 Notion 单向迁入，只回填工作台 ID。旧版未提示更新时，请下载对应系统的安装包并核对同名 SHA-256 摘要。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.67",
+      "assets": {
+        "win-x64": {
+          "build": "e4b1b0ea96daa803572e3f84",
+          "fileName": "iworkbench-0.0.67-e4b1b0ea96daa803572e3f84-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.67/iworkbench-0.0.67-e4b1b0ea96daa803572e3f84-win-x64-Setup.exe",
+          "sha256": "3d1c8f1c40946a5e2bdb5960ace43d9054a3e437cbd0de418b9b1bd8d8d2553a",
+          "size": 216386648
+        }
+      }
     }
   ]
 }
