@@ -1425,6 +1425,13 @@
           "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.68/iworkbench-0.0.68-a2324052a22aa1dffdf96b23-win-x64-Setup.exe",
           "sha256": "1bc118e0ec1ba01c4c805c14b0f6a53cffae32a563a5ceb95525c4bec71d6f84",
           "size": 216393816
+        },
+        "darwin-arm64": {
+          "build": "2b295d141bec4c4cc445f434",
+          "fileName": "iworkbench-0.0.68-2b295d141bec4c4cc445f434-darwin-arm64.dmg",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.68/iworkbench-0.0.68-2b295d141bec4c4cc445f434-darwin-arm64.dmg",
+          "sha256": "440202ce9f94e0a97164414d7345bf6b8d386fdebcd46c0803aff982d75b8957",
+          "size": 227110983
         }
       }
     }
