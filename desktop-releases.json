@@ -1459,6 +1459,24 @@
           "size": 223554403
         }
       }
+    },
+    {
+      "version": "0.0.70",
+      "tag": "iworkbench-v0.0.70",
+      "commit": "0f893281346919253c23b5ee4865abdc1ddb1eb8",
+      "ledger": 17,
+      "publishedAt": "2026-12-29T17:52:26.074Z",
+      "notes": "配合 Orca 插件 0.5.0，可在收件箱筛选、查看详情、编辑归属和重试，直接用原生编辑器打开收件原件。请先升级桌面端，再升级插件。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.70",
+      "assets": {
+        "win-x64": {
+          "build": "f20057a79d9f34e638b7d637",
+          "fileName": "iworkbench-0.0.70-f20057a79d9f34e638b7d637-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.70/iworkbench-0.0.70-f20057a79d9f34e638b7d637-win-x64-Setup.exe",
+          "sha256": "499d493282c63c41ef9fd0b5663000ba0d7ef34ef05be3bc4504a93128ddfbbd",
+          "size": 216418392
+        }
+      }
     }
   ]
 }
