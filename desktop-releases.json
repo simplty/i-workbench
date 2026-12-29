@@ -1409,6 +1409,24 @@
           "size": 223991213
         }
       }
+    },
+    {
+      "version": "0.0.68",
+      "tag": "iworkbench-v0.0.68",
+      "commit": "cbf73050a8304e136fe5637edce28df5ae7a3e81",
+      "ledger": 17,
+      "publishedAt": "2026-12-29T14:33:37.876Z",
+      "notes": "配合 Orca 插件 0.4.0，可在任务详情打开资料文件，也可将会话整理成 README.md 草稿。草稿需本人确认才会保存。原文有变动时会保留草稿，核对最新内容后再保存。请先升级桌面端，再升级插件。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.68",
+      "assets": {
+        "win-x64": {
+          "build": "a2324052a22aa1dffdf96b23",
+          "fileName": "iworkbench-0.0.68-a2324052a22aa1dffdf96b23-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.68/iworkbench-0.0.68-a2324052a22aa1dffdf96b23-win-x64-Setup.exe",
+          "sha256": "1bc118e0ec1ba01c4c805c14b0f6a53cffae32a563a5ceb95525c4bec71d6f84",
+          "size": 216393816
+        }
+      }
     }
   ]
 }
