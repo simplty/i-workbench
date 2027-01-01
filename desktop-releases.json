@@ -1509,6 +1509,24 @@
           "size": 226502673
         }
       }
+    },
+    {
+      "version": "0.0.72",
+      "tag": "iworkbench-v0.0.72",
+      "commit": "572122e0e2bd5bc029e2e40077a96581d90748eb",
+      "ledger": 18,
+      "publishedAt": "2027-01-01T06:44:18.041Z",
+      "notes": "收件箱与归档现在按年、月整理。已有收件会在空闲时自动归位，保留原文件夹名称。移动或重命名本地资料不再搬动网盘原件，恢复、分享和清理前会核对网盘文件。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.72",
+      "assets": {
+        "win-x64": {
+          "build": "1a1bfe40eefe53fb18c30fdc",
+          "fileName": "iworkbench-0.0.72-1a1bfe40eefe53fb18c30fdc-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.72/iworkbench-0.0.72-1a1bfe40eefe53fb18c30fdc-win-x64-Setup.exe",
+          "sha256": "5b8d2eb9aed13dcc67f1b2a5b58a48c4d849261b6b280945a55f0c365b049c97",
+          "size": 216433240
+        }
+      }
     }
   ]
 }
