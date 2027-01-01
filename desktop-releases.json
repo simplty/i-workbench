@@ -1534,6 +1534,24 @@
           "size": 224366760
         }
       }
+    },
+    {
+      "version": "0.0.73",
+      "tag": "iworkbench-v0.0.73",
+      "commit": "9886a3a1e8872011ed973c52a45d5391bdad17ef",
+      "ledger": 18,
+      "publishedAt": "2027-01-01T08:14:05.111Z",
+      "notes": "聚焦页可切换查看本周、本月和今年的计划与复盘，资料页可按年份回看原文和相关讨论。新增本机受信管家接入及盯梢状态读取，改进项目与任务说明的同步。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.73",
+      "assets": {
+        "win-x64": {
+          "build": "cca1cdc2acf4efbc1d24b970",
+          "fileName": "iworkbench-0.0.73-cca1cdc2acf4efbc1d24b970-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.73/iworkbench-0.0.73-cca1cdc2acf4efbc1d24b970-win-x64-Setup.exe",
+          "sha256": "651dbcba0bf517ee9f0e0805214076092c17031cfffa1a6f87f42bca93be0128",
+          "size": 216369240
+        }
+      }
     }
   ]
 }
