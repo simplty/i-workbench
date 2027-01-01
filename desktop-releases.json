@@ -1584,6 +1584,24 @@
           "size": 225252462
         }
       }
+    },
+    {
+      "version": "0.0.75",
+      "tag": "iworkbench-v0.0.75",
+      "commit": "73733decd1b32f438fb7c8ccb979f0b935581ef0",
+      "ledger": 18,
+      "publishedAt": "2027-01-01T15:43:04.590Z",
+      "notes": "任务读取 MCP 新增脱敏短备注、创建时间和更新时间，支持按可见备注搜索和按偏移量分页。修复 Notion 行内格式回读误判导致任务或项目说明图片未完成绑定的问题。",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.75",
+      "assets": {
+        "win-x64": {
+          "build": "efda44455b47f3d1cba912aa",
+          "fileName": "iworkbench-0.0.75-efda44455b47f3d1cba912aa-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.75/iworkbench-0.0.75-efda44455b47f3d1cba912aa-win-x64-Setup.exe",
+          "sha256": "0fd927547dd547fdde364b122fa044a9f55531f7521631a80d02f5af0c8fea9e",
+          "size": 216372312
+        }
+      }
     }
   ]
 }
