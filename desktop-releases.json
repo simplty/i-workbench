@@ -1559,6 +1559,24 @@
           "size": 224747895
         }
       }
+    },
+    {
+      "version": "0.0.74",
+      "tag": "iworkbench-v0.0.74",
+      "commit": "d70010185f5d98b2edd4e8b42f02bc41b1be8848",
+      "ledger": 18,
+      "publishedAt": "2027-01-01T08:56:50.785Z",
+      "notes": "剥离宿主继承的 Crashpad 管道环境变量，消除任务说明 MCP 对正则与通配符的路径误判",
+      "releaseUrl": "https://github.com/simplty/i-workbench/releases/tag/iworkbench-v0.0.74",
+      "assets": {
+        "win-x64": {
+          "build": "ef1459245a77e0d3eadad6f1",
+          "fileName": "iworkbench-0.0.74-ef1459245a77e0d3eadad6f1-win-x64-Setup.exe",
+          "url": "https://github.com/simplty/i-workbench/releases/download/iworkbench-v0.0.74/iworkbench-0.0.74-ef1459245a77e0d3eadad6f1-win-x64-Setup.exe",
+          "sha256": "a832f6fef4a03556cab799abc01ddab5890e1d3d273da0d8b5fa778562b3751a",
+          "size": 216370776
+        }
+      }
     }
   ]
 }
